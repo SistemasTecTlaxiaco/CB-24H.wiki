@@ -1,0 +1,3 @@
+En el transcurso de la materia  **Fundamentos de Ingeniera de Software** durante este semestre se lograron comprender la importancia de las etapas que requiere una proyecto para llevarlo acabo. De igual manera se tocaron los puntos necesarios para desarrollar un buen proyecto(Metodologías, calidad de software, valor del producto, propuesta de valor, etc.). Ya que conforme a este podemos entregar un buen producto para satisfacer al cliente.
+ 
+ 
