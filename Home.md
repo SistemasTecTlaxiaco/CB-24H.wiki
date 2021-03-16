@@ -2,7 +2,7 @@
 ## BIENVENIDOS 
 ***
 
-![Logo](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/logo.jpeg)
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/logo.png)
 
 ### **CB-24H** 
 
