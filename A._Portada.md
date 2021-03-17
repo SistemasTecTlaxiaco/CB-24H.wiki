@@ -1,1 +1,1 @@
-> ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/Portada1.png)
+> ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/Portadaa1.PNG)
