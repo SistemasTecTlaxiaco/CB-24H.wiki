@@ -1,6 +1,6 @@
 **`REQUISITOS NO FUNCIONALES`**
 
-![N.F.1](https://github.com/ElvisS10/Software_Proyecto/blob/master/Imagenes/Requisito%20no%20Funcional%201.jpg)
+> ![]( https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/RNF-1.png)
 
-
-![R.N.F2](https://github.com/ElvisS10/Software_Proyecto/blob/master/Imagenes/Requisito%20no%20Funcional%202.jpg)
+> ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/RNF-2.png)
+> ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/RNF-3.png)
