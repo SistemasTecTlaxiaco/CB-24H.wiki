@@ -1,1 +1,1 @@
-![](https://github.com/ElvisS10/Software_Proyecto/blob/master/Imagenes/Objetivos%20del%20sistema.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/Objetivo%20del%20Sistema.png)
