@@ -1,1 +1,1 @@
-![Software](https://github.com/ElvisS10/Software_Proyecto/blob/master/Portada.PNG)
+> ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/Portada1.png)
