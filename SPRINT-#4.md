@@ -133,5 +133,42 @@ Ya creado nuestra cuenta procedemos a agregar nuestro proyecto con la cual vamos
 ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/11.png)
 
 *	Seguido nos aparecerá la siguiente ventana en la cual le daremos un nombre a nuestro proyecto, así también una leve descripción y por último en la parte inferior encontraremos la opción de crear proyecto.
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/12.png)
+*	Ya creado nuestro proyecto nos lo notificara
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/13.png)
+*	Después de unos segundos nos aparecerá una ventana de bienvenida y una pequeña recomendación.
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/14.png)
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/15.png)
+*	Ya leído la bienvenida y recomendación, nos dirigimos a la pestaña de casos de prueba y le damos clic al botón de Agregar sección.
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/16.png)
+*	Seguido nos aparecerá la siguiente ventana a la cual rellenaremos para agregar una sección. 
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/17.png)
+*	Seguido procedemos a agrega un caso de prueba de la siguiente manera y también nos daremos cuenta se agregó nuestra sección.
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/18.png)
+*	Cuando le demos clic al botón de Agregar casos de prueba nos aparecerá lo siguiente y rellenamos el recuadro remarcado de la siguiente manera
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/19.png)
 
-![](
+## 5.1 Precondición
+Para esta parte nos dirigimos al recuadro remarcado donde insertaremos la o las condiciones previas.
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/20.png)
+
+## 5.2 Paso 1, Paso 2, Paso 3.
+Para esta parte insertaremos los pasos necesarios para ejecutar el caso de prueba.
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/21.png)
+
+## 5.3 Postcondición
+Insertaremos el resultado esperado después de ejecutar el caso de prueba ya rellenado todo le damos clic en el botón verde que dice Agregar casos de prueba.
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/22.png)
+
+Como podemos ver ya nos aparece los demás componentes de nuestro caso de prueba.
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/23.png)
+Entonces proseguimos a agregar las demás secciones con sus respectivos casos de prueba.
+
+## 6.	Se debe se correr el Test Case si hubiese algún error se captura una incidencia en GitHub en el Tablero de Kanban y se debe asignar el bug a algún miembro del equipo y arreglarlo.
+Una vez agregado los casos de prueba, nos dirigimos a la pestaña de EJECUCIÓN DE PRUEBAS Y RESULTADOS, donde encontraremos nuestro proyecto para poder realizar el caso de pruebas y le damos clic.
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/24.png)
+
+![]()
+![]()
+![]()
+![]()
