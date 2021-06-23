@@ -168,6 +168,14 @@ Entonces proseguimos a agregar las demás secciones con sus respectivos casos de
 Una vez agregado los casos de prueba, nos dirigimos a la pestaña de EJECUCIÓN DE PRUEBAS Y RESULTADOS, donde encontraremos nuestro proyecto para poder realizar el caso de pruebas y le damos clic.
 ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/24.png)
 
+Este nos dirigirá a la siguiente ventana donde pasaremos a realizar las pruebas.
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/25.png)
+
+Le daremos clic sobre el siguiente recuadro.
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/26.png)
+
+![]()
+![]()
 ![]()
 ![]()
 ![]()
