@@ -48,4 +48,4 @@ En esta práctica utilizaremos Adobe XD que es un software para crear y comparti
 A continuación, se describen los pasos a seguir para la realización de nuestro prototipo en el Software Adobe XD. 
 1. Una vez que ya se tenga instalado nuestro Software Adobe XD, podemos apreciar las plantillas que este Software nos ofrece. 
 
-
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/IProto1.png)
