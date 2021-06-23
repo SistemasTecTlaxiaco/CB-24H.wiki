@@ -172,11 +172,16 @@ Este nos dirigirá a la siguiente ventana donde pasaremos a realizar las pruebas
 ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/25.png)
 
 Le daremos clic sobre el siguiente recuadro.
-![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/26.png)
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/27.png)
 
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
+En la parte inferior de las propiedades podremos encontrar la pestaña de **RESULTADOS & COMENTARIOS** con sus respectivos botones.
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/28.png)
+
+## Resultados 
+Como podemos ver, nos marca un 67% de casos aprobados a lo cual se irá mejorando para poder dar un porcentaje más elevado.
+
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/29.png)
+
+## Conclusión
+Al elaborar esta práctica se cumple el objetivo definido inicialmente, llevando a cabo lo visto en la información teórica se elaboró el grafo de nuestra página web para posteriormente poder implementar el uso de la fórmula :v(G)=1+nps que es la que nos ayudó a conocer la complejidad ciclomática, es decir la cantidad de casos de prueba necesarios a realizar para verificar la calidad y funcionalidad de nuestra página web, estos son los mismos casos de prueba que llevamos a cabo en TestRail, esta herramienta nos proporcionó mayor facilidad para gestionar todo el proceso de prueba de nuestro proyecto, desde los detalles de los casos de prueba, los requisitos previos, los pasos a realizar y los resultados esperados, esta herramienta es bastante útil para cualquier proyecto de este tipo ya que como se mencionó nos permite gestionar adecuadamente para poder entregar al cliente final un sistema bien elaboradp, con una correcta funcionalidad, por ello es importante familiarizarse con este tipo de herramientas que como vimos es muy interesante y no es nada complejo, y estas nos estarán brindando el soporte necesario en los futuros proyectos que se planteen y se lleguen a elaborar.
+
