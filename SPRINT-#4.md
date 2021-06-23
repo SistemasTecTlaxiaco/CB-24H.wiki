@@ -1,23 +1,23 @@
 > ##  DOCUMENTACION QUE SE HA REALIZADO DURANTE EL SPRINT #4
 # Practica de Casos de Prueba
+# Test Case (Test Link)
 
 ## **Contenido**
-1. Objetivo	4
-1. Descripción	4
-1. Material	5
-1. Procedimiento	5
-1.	Leer el documento para calcular la complejidad ciclomática de login que se diseñó para el acceso al sistema.	5
-2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login.	10
-3.	Utilizar las fórmulas matemáticas para determinar la complejidad ciclomática y determinar cuántos casos de prueba se debe hacer al login.	11
-4.	Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test Case).	11
-5.	Redactar el Test Case en Test Rail.	14
-5.1 Precondición	21
-5.2 Paso 1, Paso 2, Paso 3.	21
-5.3 Postcondición	22
-6.	Se debe se correr el Test Case si hubiese algún error se captura una incidencia en GitHub en el Tablero de Kanban y se debe asignar el bug a algún miembro del equipo y arreglarlo	23
-1. Resultados	26
-1. Conclusión	27
-
+1. Objetivo
+1. Descripción	
+1. Material	
+1. Procedimiento	
+1.	Leer el documento para calcular la complejidad ciclomática de login que se diseñó para el acceso al sistema.	
+2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login.	
+3.	Utilizar las fórmulas matemáticas para determinar la complejidad ciclomática y determinar cuántos casos de prueba se debe hacer al login.
+4.	Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test Case).	
+5.	Redactar el Test Case en Test Rail.	
+5.1 Precondición	
+5.2 Paso 1, Paso 2, Paso 3.	
+5.3 Postcondición	
+6.	Se debe se correr el Test Case si hubiese algún error se captura una incidencia en GitHub en el Tablero de Kanban y se debe asignar el bug a algún miembro del equipo y arreglarlo	
+1. Resultados	
+1. Conclusión	
 ## **Índice de imágenes**
 1. Ilustración 1............................................................6
 1. Ilustración 2............................................................7
