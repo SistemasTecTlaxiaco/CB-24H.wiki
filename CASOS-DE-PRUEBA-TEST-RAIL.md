@@ -3,52 +3,21 @@
 # Test Case (Test Link)
 
 ## **Contenido**
-1. Objetivo
-1. Descripción	
-1. Material	
-1. Procedimiento	
-1.	Leer el documento para calcular la complejidad ciclomática de login que se diseñó para el acceso al sistema.	
-2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login.	
-3.	Utilizar las fórmulas matemáticas para determinar la complejidad ciclomática y determinar cuántos casos de prueba se debe hacer al login.
-4.	Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test Case).	
-5.	Redactar el Test Case en Test Rail.	
-5.1 Precondición	
-5.2 Paso 1, Paso 2, Paso 3.	
-5.3 Postcondición	
-6.	Se debe se correr el Test Case si hubiese algún error se captura una incidencia en GitHub en el Tablero de Kanban y se debe asignar el bug a algún miembro del equipo y arreglarlo	
-1. Resultados	
-1. Conclusión	
-## **Índice de imágenes**
-1. Ilustración 1............................................................6
-1. Ilustración 2............................................................7
-1. Ilustración 3............................................................8
-1. Ilustración 4............................................................8
-1. Ilustración 5............................................................10
-1. Ilustración 6............................................................11
-1. Ilustración 7............................................................11
-1. Ilustración 8............................................................12
-1. Ilustración 9............................................................12
-1. Ilustración 10............................................................13
-1. Ilustración 11............................................................14
-1. Ilustración 12............................................................15
-1. Ilustración 13............................................................15
-1. Ilustración 14............................................................16
-1. Ilustración 15............................................................17
-1. Ilustración 16............................................................17
-1. Ilustración 17............................................................18
-1. Ilustración 18............................................................19
-1. Ilustración 19............................................................20
-1. Ilustración 20............................................................20
-1. Ilustración 21............................................................21
-1. Ilustración 22............................................................22
-1. Ilustración 23............................................................22
-1. Ilustración 24............................................................23
-1. Ilustración 25............................................................24
-1. Ilustración 26............................................................24
-1. Ilustración 27............................................................25
-1. Ilustración 28............................................................25
-1. Ilustración 29............................................................26
-1. Ilustración 30............................................................27
+> 1. Objetivo
+> 1. Descripción	
+> 1. Material	
+> 1. Procedimiento	
+> 1. Leer el documento para calcular la complejidad ciclomática de login que se diseñó para el acceso al sistema.	
+> 2. Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login.	
+> 3. Utilizar las fórmulas matemáticas para determinar la complejidad ciclomática y determinar cuántos casos de prueba se debe hacer al login.
+> 4. Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test Case).	
+> 5. Redactar el Test Case en Test Rail.	
+> 5. Precondición	
+> 5. Paso 1, Paso 2, Paso 3.	
+> 5. Postcondición	
+> 6. Se debe se correr el Test Case si hubiese algún error se captura una incidencia en GitHub en el Tablero de Kanban y se debe asignar el bug a algún miembro del equipo y arreglarlo	
+> 1. Resultados	
+> 1. Conclusión	
 
 ## Objetivo
 El objetivo de esta práctica es aprender el uso de técnicas que nos permitan definir la cantidad de pruebas que se deban realizar para poder entregar una aplicación de calidad que deje satisfecho a cualquier cliente, de acuerdo a la información teórica nos apoyaremos de fórmulas que nos permitan definir esta cantidad de casos, así mismo manejaremos algunas páginas o software en donde se pueda llevar un control o gestionar los casos de prueba que sean necesarios realizar, en este caso será TestRail la herramienta que nos ayudará a cumplir el objetivo.
