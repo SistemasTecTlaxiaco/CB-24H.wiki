@@ -33,10 +33,13 @@ De todas las soluciones que existen en el mercado, la tuya es la definitiva
 •	Github  
   
 # Desarrollo  
-1.	Como primer paso se creó un repositorio, y en la parte principal para tener presentación y una pequeña imagen que identifique nuestro proyecto![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/Propuesta%201.png) 
+1.	Como primer paso se creó un repositorio, y en la parte principal para tener presentación y una pequeña imagen que identifique nuestro proyecto
+
+![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/Propuesta%201.png) 
    
  
-2.	Después de la presentación nos ubicamos en la parte de wiki para que ahí visualizaremos el índice y encontraremos más información a fondo de nuestro proyecto. 
+2.	Después de la presentación nos ubicamos en la parte de wiki para que ahí visualizaremos el índice y encontraremos más información a fondo de nuestro proyecto.
+ 
 ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/Propuesta%202.png)
  
  ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/Propuesta%203.png)  
