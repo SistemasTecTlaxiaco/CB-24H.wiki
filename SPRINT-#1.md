@@ -56,6 +56,7 @@ De todas las soluciones que existen en el mercado, la tuya es la definitiva
 ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/Propuesta%205.png) 
    
 4.	Se creara la matriz de rastreabilidad esto nos ayuda a darle seguimiento a cada requisito, estableciendo fechas limites, prioridad y un integrante quien será el principal encargado de la actividad designada.  
+
 ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/Propuesta%206.png)
  
  
