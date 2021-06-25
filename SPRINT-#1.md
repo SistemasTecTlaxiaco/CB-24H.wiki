@@ -10,14 +10,6 @@
 8. Conclusiones	
 
   
-# Lista de figuras  
-1. Ilustración 1 Presentación del repositorio  
-2. Ilustración 2 Portada del repositorio 
-3. Ilustración 3 Requisitos funcionales 
-4. Ilustración 4 Casos de usos 
-5. Ilustración 5 "Sistemas Tec" 
-6. Ilustración 6 Matriz de rastreabilidad 
-
 # Introducción  
 Una propuesta de valor es un recurso para transmitir de manera objetiva y directa las ventajas que una empresa puede aportar a sus clientes. Mostrarles a los clientes lo que tu empresa puede ofrecer es indispensable para involucrarlos.  
 La propuesta de valor relaciona los aspectos más destacados de una empresa y la posiciona entre sus consumidores, lo que mejora su capacidad para resolver los problemas que ellos tienen. Todo esto se muestra en un contenido objetivo, transparente y creativo.  
