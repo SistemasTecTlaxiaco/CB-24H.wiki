@@ -8,7 +8,7 @@
 	 
 **Procedimiento**
 > 1. Aplicación Web Responsiva	
-> 2. Modelo arquitectónico MVc (Modelo Vista Controlador)	 
+> 2. Modelo arquitectónico MVC (Modelo Vista Controlador)	 
 > 3. Seguridad de App con sesiones en PHP y encriptación de datos	 
 > 4. Convertir los requisitos funcionales a Historias de Usuario	 
 > 5. Aplicación de la metodología SCRUM para el desarrollo del login y el sistema a desarrollar	
