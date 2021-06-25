@@ -11,23 +11,6 @@
 6. Resultado
 7. Conclusión
 
-### Lista de figuras
-1. Ilustración 1
-2. Ilustración 2
-3. Ilustración 3
-4. Ilustración 4
-5. Ilustración 5
-6. Ilustración 6
-7. Ilustración 7
-8. Ilustración 8
-9. Ilustración 9
-10. Ilustración 10
-11. Ilustración 11
-12. Ilustración 12
-13. Ilustración 13
-14. Ilustración 14
-15. Ilustración 15
-
 ## Objetivo:  
  
 EL objetivo de esta práctica es plasmar las ideas que tenemos para así mismo mostrar como su nombre lo dice un prototipo, para que de esta manera nuestro cliente tenga una idea de cómo quedara el diseño, y así mismo el funcionamiento del mismo, para que de igual manera se tenga una opinión de mejoras a futuro, así también quitando partes que no son de agrado, esta fase es muy importante ya que mientras más nos corrijan y nos den consejos, nosotros podemos crecer como desarrolladores. 
