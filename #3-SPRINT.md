@@ -180,4 +180,94 @@ Para definir una historia de usuario debemos responder a las siguientes pregunta
 
 ![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/F-E6.png)
 
+## 5. Aplicación de la metodología SCRUM para el desarrollo del login y el sistema a desarrollar. 
+### 5.1 Product Backlog 
+El product backlog (o pila de producto) es un listado de todas las tareas que se pretenden hacer durante el desarrollo de un proyecto. 
+Todas las tareas deben listarse en el product backlog, para que estén visibles ante todo el equipo y se pueda tener una visión panorámica de todo lo que se espera realizar.
+ 
+¿Qué tan extenso puede ser? 
+
+Si el proyecto o producto amerita una lista larga, podemos tener cientos o miles de actividades en el product backlog. Nosotros asignamos prioridades sobre el product backlog, en base a las necesidades del cliente y la complejidad de cada actividad. 
+Así mismo, de forma sucesiva, cada sprint produce detalles adicionales, en el diseño, en la funcionalidad, y la verificación de actividades.
+ 
+¿Cómo se redactan los elementos que van en el Product Backlog? 
+
+La forma predominante en un equipo que usa Scrum, es expresar las características en forma de user stories (historias de usuario), que son breves descripciones de la funcionalidad que se desea, contadas desde la perspectiva del usuario. Un ejemplo es:  "Como comprador, yo puedo revisar los productos que están en mi carrito de compras antes de confirmar mi compra, y así estar seguro de lo que he seleccionado" 
+
+### 5.2 Sprint Planing 
+
+La reunión de planificación del Sprint sigue un flujo y tiene un límite de tiempo de hasta ocho horas para un Sprint de un mes. En este evento es creado por el trabajo colaborativo de todo el Equipo Scrum (Scrum Master, Product Owner y el Equipo de Desarrollo). 
+ 
+El Scrum Master asegura que el evento se lleve a cabo y que los asistentes comprendan su propósito. Esa es la cosa más importante, porqué si no el equipo perderá su motivación y su objetivo. El Scrum Master le enseña al Equipo Scrum a mantenerlo dentro del tiempo.  
+
+La Sprint Planning responde a lo siguiente: 
+
+¿Qué se puede entregar en el Incremento resultante del próximo Sprint?
+ 
+¿Cómo se logrará el trabajo necesario para lograr el Incremento? 
+
+El trabajo se selecciona de la Pila de productos y se coloca en la Pila de Sprint. Ahora recordamos que el trabajo en el Sprint Backlog no es un compromiso, es un pronóstico (forecast). El único contenedor de un Sprint es su caja de tiempo (timebox), no el trabajo planeado para el Sprint.
+ 
+La meta del Sprint: El objetivo de Sprint es un conjunto de objetivos para el Sprint que se puede cumplir mediante la implementación de la cartera de productos. Proporciona orientación al Equipo de Desarrollo sobre por qué está construyendo el Incremento. El Objetivo Sprint le da al Equipo de Desarrollo cierta flexibilidad con respecto a la funcionalidad implementada dentro del Sprint. A medida que el Equipo de Desarrollo trabaja, lo hace con el Objetivo Sprint siempre en mente
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E7.png)
+
+### 5.3 Sprint Backlog 
+
+Conocido también como lista de tareas de la iteración. Es un subconjunto de objetivos/requisitos del Product Backlog seleccionado para la iteración actual y su plan de tareas de desarrollo. El equipo lo elabora en la reunión de planificación de la iteración (Sprint planning) seleccionando lo que prevé que podrá completar y demostrar al cliente al finalizar la iteración, en forma de incremento de producto preparado para ser entregado. El Sprint Backlog una planificación táctica del trabajo a realizar en la iteración actual. 
+
+Esta lista permite ver las tareas donde el equipo está teniendo problemas y no avanza, con lo que le permite tomar decisiones al respecto. Para cada uno de los objetivos/requisitos se muestran sus tareas, el esfuerzo pendiente para finalizarlas y la auto asignación inicial que han hecho los miembros del equipo. 
+
+El progreso de la iteración y su velocidad con respecto a tareas u horas pendientes se puede mostrar mediante un gráfico de trabajo pendiente (Burndown chart). 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E8.png)
+
+El tablero de tareas (Scrum Taskboard) 
+
+La lista de objetivos a completar en la iteración (Product Backlog Items) se puede gestionar mediante un tablón de tareas (Scrum Taskboard). Al lado de cada objetivo se ponen las tareas necesarias para completarlo, en forma de post-its, y se van moviendo hacia la derecha para cambiarlas de estado (pendientes de iniciar, en progreso, hechas). Para cada miembro del equipo se puede utilizar adhesivos de colores más pequeños sobre cada tarea, de manera que se pueda ver en qué tareas está trabajando cada cual. 
+
+5.4 Scrum
+ 
+La metodología Scrum es un marco de trabajo o framework que se utiliza dentro de equipos que manejan proyectos complejos. Es decir, se trata de una metodología de trabajo ágil que tiene como finalidad la entrega de valor en períodos cortos de tiempo y para ello se basa en tres pilares: la transparencia, inspección y adaptación. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E9.png)
+
+Al estar enmarcada dentro de las metodologías agile, Scrum se basa en aspectos como:  
+
+•	La flexibilidad en la adopción de cambios y nuevos requisitos durante un proyecto complejo. 
+
+•	El factor humano. 
+
+•	La colaboración e interacción con el cliente.  
+
+•	El desarrollo iterativo como forma de asegurar buenos resultados. 
+
+Los pilares o características de la metodología Scrum más importantes son 3: 
+
+•	1. Transparencia: Con el método Scrum todos los implicados tienen conocimiento de qué ocurre en el proyecto y cómo ocurre. Esto hace que haya un entendimiento “común” del proyecto, una visión global. 
+
+•	2. Inspección: Los miembros del equipo Scrum frecuentemente inspeccionan el progreso para detectar posibles problemas. La inspección no es un examen diario, sino una forma de saber que el trabajo fluye y que el equipo funciona de manera auto-organizada. 
+
+•	3. Adaptación: Cuando hay algo que cambiar, el equipo se ajusta para conseguir el objetivo del sprint. Esta es la clave para conseguir el éxito en proyectos complejos, donde los requisitos son cambiantes o poco definidos y en donde la adaptación, la innovación, la complejidad y flexibilidad son fundamentales. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E10.png)
+
+### Roles en el equipo Scrum 
+
+Con la metodología Scrum, el equipo tiene como foco entregar valor y ofrecer resultados de calidad que permitan cumplir los objetivos de negocio del cliente. Para ello, los equipos de Scrum son auto-organizados y multifuncionales. Es decir, cada uno es responsable de unas tareas determinadas y de terminarlas en los tiempos acordados. Esto garantiza la entrega de valor del equipo completo, sin necesidad de ayuda o la supervisión minuciosa de otros miembros de la organización. 
+
+En Scrum existen 3 roles muy importantes : Product Owner, Scrum Master y Equipo de desarrollo. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E11.png)
+
+### 5.5 Sprint review 
+
+El SPRINT REVIEW (o Revisión del Sprint) es uno de los cinco eventos de 
+Scrum y se realiza al final del Sprint. Durante esta ceremonia se revisa el Incremento, es decir, lo que se realizó durante el Sprint, y se analizan los cambios que tuvo el Product Backlog. El principal objetivo del Sprint Review es obtener feedback de los Stakeholders para inspeccionar y evaluar el producto a fin de ajustar el Product Backlog. A lo largo de la Revisión del Sprint o Sprint Review participa todo el Equipo Scrum, es decir, el Product Owner, el Scrum Master, los Developers y los Stakeholders (los interesados clave, invitados por el Product Owner). El Scrum Master garantiza que el evento se realice y que los participantes comprendan su finalidad. 
+¿Qué temas deben ser discutidos en el Sprint Review? 
+
+
+
+
+
 
