@@ -191,7 +191,11 @@ Visualizamos nuestra base de datos y podemos observar que el usuario se almaceno
 Como podemos ver al cargar un usuario tenemos acceso a nuestra página principal
 (imagen)
 
-
+# Sprint #2 
+En nuestro sprint #2 hemos mejorado y trabajado en partes del diseño y la mejora de aplicación tanto en el Front-End y en el Back-End. Es por eso que retomamos el Scrum para medir los tiempos de rediseño y codificación para la aplicación.  
+## Front-End 
+(imagen)
+(imagen)
 
 
 
