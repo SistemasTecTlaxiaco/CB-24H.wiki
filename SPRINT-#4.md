@@ -196,23 +196,83 @@ En nuestro sprint #2 hemos mejorado y trabajado en partes del diseño y la mejor
 ## Front-End 
 (imagen)
 (imagen)
+(imagen)
+
+En el sprint #2 retomamos el Scrum del Back-End para reestructurar el código y mejorar la codificación de nuestra aplicación.  
+## Back-End
+(imagen)
+(imagen)
+
+# Diseño de la aplicación final. 
+Se rediseño la aplicación por lo que nuestra página de inicio estará de la siguiente manera cuando el usuario acceda a nuestro link. 
+(imagen)
+
+Al login solo le hizo un pequeño ajusto en la parte de redirección al registro. 
+(imagen)
+
+Por ultimo a la venta de registrar se le modifico ya que solo queremos que el usuario registre un nombre de usuario y contraseña. 
+(imagen)
+
+La ventana principal después del logeo será la siguiente y como de inicio cargara la vista home o Dashboard. 
+(imagen)
+
+Contaremos con una sección de Historial donde el usuario podrá ver los productos que registre para su local.
+(imagen)
+
+En nuestra siguiente sección será la parte donde el usuario fijara el local y de donde se encuentra el negocio. 
+(imagen)
+
+Tendremos un panel para que el usuario pueda poner definir un nombre y una foto de perfil para que sea más amigable su instancia en la aplicación. 
+(imagen)
+
+De igual manera tendremos una sección la cual le permitirá al usuario cambiar su contraseña por si no quiere seguir con el que se registró inicialmente. 
+(imagen)
+
+# Codificación de Front-End 
+En la parte d front-end codificamos y diseñamos nuestras páginas web como se muestra a continuación. 
+(imagen)
+(imagen)
+(imagen)
+
+# Codificación Back-End
+Tenemos todos los componentes para el funcionamiento de SQL asi como las vistas en nuestras páginas web. 
+(imagen)
+(imagen)
+(imagen)
+
+En nuestra siguiente imagen es donde se realiza toda la parte de autentificación de los usuarios al momento de logearse con el nombre de usuario y contraseña. 
+(imagen)
+
+Contamos con un archivo Js la cual es donde definimos las funciones y operaciones que se realizaran como en nuestro caso al momento que se registre, el usuario no exista etc. Son funciones para ser más intuitivo la aplicación.  
+(imagen)
 
 
+Tenemos un archivo muy importante la cual nos permitió hacer muchas correcciones a nuestra aplicación siendo de mucha ayuda ya que es como hemos encontrado todos los bugs que íbamos generando a través del desarrollo de nuestra aplicación, y cómo podemos observar en la siguiente imagen obtuvimos un total de 32,628 errores. La cual logreamos completar y hacer que la aplicación final no tuviera fallas cuando se le entregue al usuario final.
+(imagen)
 
 
+# Resultado final
+Hemos pruebas finales para comprobar si es funcional la aplicación. Hacemos un logeo para comprobar funcione nuestra aplicación y al momento de hacer el logeo nuestra sección de home  nos carga exitosamente. 
+(imagen)
 
+Si nos dirigimos a la sección de Historial nos carga perfectamente y nos muestra información que hemos agregado y comprobamos que los datos se cargar perfectamente que están almacenados en nuestra base de datos. 
+(imagen)
 
+Si nos dirigimos a la pare de Mapa podemos ver que nuestro mapa nos carga exitosamente que es donde el usuario podrá definir su ubicación del local.
+Nota: En la parte del mapa esta en desarrollo y en investigación para su implementación. 
+(imagen)
+ 
+En nuestro panel de usuario que es el perfil es donde hemos definido un nombre y hemos cargado una foto la cual este se carga exitosamente al igual que el nombre y si podemos observar en la parte inferior izquierda se nos muestra el nombre y la foto de perfil. 
+(imagen)
 
+En nuestra sección de Password nos carga bien nuestra interfaz para que el usuario cuando desee pueda modificar su contraseña si lo desea. 
+(imagen)
 
-
-
-
-
-
-
-
-
-
+ 
+# Conclusión 
+Una vez realizado el desarrollo de la documentación sobre nuestra aplicación y la arquitectura del software que lo compondrá para su desarrollo, podemos decir que un buen diseño de interfaz y del  alcance que este tendrá. En el diseño de la aplicación se realizó una buena interfaz con funcionalidades amigables y que al usuario le sea agradable para que este sea llamativo y el usuario pueda y quiera volver a utilizar nuestra aplicación a futuro. De igual manera hemos diseñado la estructura de base de datos que es la base más importante de todo software, la cual la hemos diseño en el software de architec en el cual se definieron las variables más importantes con las cuales trabajara nuestra aplicación.
+Cabe recalcar que este es un prototipo y que primero se llevara a cabo en una plataforma web, con la cual se trabajara con el prototipo actual y de igual manera con la estructura de base de datos que hemos diseñado para la aplicación, conforme avancemos en la materia lo iremos actualizando con mejores funcionalidades que para el usuario se le haga mejor y pueda contar con la tecnología actual.
+El proyecto se estará trabajando desde un repositorio de forma local donde se estarán subiendo los códigos con la que se desarrollara la aplicación, código php con el que se estará trabajando y es un lenguaje de alto nivel, de igual manera con el modelo vista controlador (MVC), HTML, CSS, H5 y demás componentes para el desarrollo de la aplicación, como último punto se estará subiendo la aplicación a un servidor para encontrarlo en línea, el servidor donde se cargara la aplicación será HERUKO.
 
 
 
