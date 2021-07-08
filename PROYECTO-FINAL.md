@@ -351,11 +351,14 @@ Nota: En la parte del mapa esta en desarrollo y en investigación para su implem
 ![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/60.png)
  
 En nuestro panel de usuario que es el perfil es donde hemos definido un nombre y hemos cargado una foto la cual este se carga exitosamente al igual que el nombre y si podemos observar en la parte inferior izquierda se nos muestra el nombre y la foto de perfil. 
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/61.png)
 
 En nuestra sección de Password nos carga bien nuestra interfaz para que el usuario cuando desee pueda modificar su contraseña si lo desea. 
-![]()
 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/62.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/63.png)
  
 # Conclusión 
 Una vez realizado el desarrollo de la documentación sobre nuestra aplicación y la arquitectura del software que lo compondrá para su desarrollo, podemos decir que un buen diseño de interfaz y del  alcance que este tendrá. En el diseño de la aplicación se realizó una buena interfaz con funcionalidades amigables y que al usuario le sea agradable para que este sea llamativo y el usuario pueda y quiera volver a utilizar nuestra aplicación a futuro. De igual manera hemos diseñado la estructura de base de datos que es la base más importante de todo software, la cual la hemos diseño en el software de architec en el cual se definieron las variables más importantes con las cuales trabajara nuestra aplicación.
