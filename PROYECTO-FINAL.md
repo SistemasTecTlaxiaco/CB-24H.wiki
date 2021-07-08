@@ -75,32 +75,55 @@ Conforme a los primeros diseños que se habían realizado para la aplicación y 
 De igual manera se actualizo la vista de Home para cuando el usuario acceda a su cuenta.
  
 ![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/10.png)
-![]()
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/11.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/12.png)
+
 
 Creamos una opción de perfil para que el usuario pueda modificar el nombre y asignar una foto para su perfil de usuario. 
-![]()
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/13.png)
+
+
 De igual manera creamos una opción para que el usuario pueda modificar su contraseña si es que así lo desea. 
-![]()
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/14.png)
+
 DIAGRAMA DE CLASES
 El diagrama de clase es un tipo de diagrama que nos permite realizar una estructura donde se describimos con los puntos más importantes con la cual contara nuestro software y la cual será base fundamentar para el buen funcionamiento, para el desarrollo de nuestra aplicación el diagrama de clases queda de la siguiente manera.
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/15.png)
+
 
 DIAGRAMA DE SECUENCIA 
 El diagrama de secuencia es un tipo de diagrama usado para modelar interacción entre objetos en un sistema según sea su funcionalidad de dicho sistema, en este caso el diagrama de secuencias del proyecto es el siguiente:
-![]()
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/16.png)
 
 Vista de Datos (Diagrama Relacional)
-![]()
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/17.png)
+
 
 DIAGRAMA DE COMPONENTES
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/18.png)
+
 
 DIAGRAMA DE ESTADOS
-![]()
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/19.png)
+
 DIAGRAMA DE DESPLIEGUE 
 Los diagramas de despliegue se utilizan para visualizar los procesadores nodos/dispositivos de hardware de un sistema, los enlaces de comunicación entre ellos y la colocación de los archivos de software en ese hardware. 
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/20.png)
 
 
 # MODELO VISTA CONTROLADOR
