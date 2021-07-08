@@ -274,33 +274,43 @@ En el sprint #2 retomamos el Scrum del Back-End para reestructurar el código y 
 
 # Diseño de la aplicación final. 
 Se rediseño la aplicación por lo que nuestra página de inicio estará de la siguiente manera cuando el usuario acceda a nuestro link. 
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/41.png)
 
 Al login solo le hizo un pequeño ajusto en la parte de redirección al registro. 
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/42.png)
 
 Por ultimo a la venta de registrar se le modifico ya que solo queremos que el usuario registre un nombre de usuario y contraseña. 
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/43.png)
 
 La ventana principal después del logeo será la siguiente y como de inicio cargara la vista home o Dashboard. 
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/44.png)
 
 Contaremos con una sección de Historial donde el usuario podrá ver los productos que registre para su local.
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/45.png)
 
 En nuestra siguiente sección será la parte donde el usuario fijara el local y de donde se encuentra el negocio. 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/46.png)
 
 Tendremos un panel para que el usuario pueda poner definir un nombre y una foto de perfil para que sea más amigable su instancia en la aplicación. 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/47.png)
 
 De igual manera tendremos una sección la cual le permitirá al usuario cambiar su contraseña por si no quiere seguir con el que se registró inicialmente. 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/48.png)
 
 # Codificación de Front-End 
-En la parte d front-end codificamos y diseñamos nuestras páginas web como se muestra a continuación. 
-![]()
-![]()
+En la parte d front-end codificamos y diseñamos nuestras páginas web como se muestra a continuación.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/49.png)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/50.png)
+
+
 ![]()
 
 # Codificación Back-End
