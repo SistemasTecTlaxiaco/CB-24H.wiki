@@ -37,61 +37,61 @@ El sistema que pretendemos realizar será una aplicación hibrida ya que deseamo
 # INTERFAZ GRAFICA DE LA APLICACIÓN 
 ## Prototipo (Mockups) en ADOBE XD 
 En la ventana principal de nuestra aplicación se encontraran las ubicaciones de los locales registrados desde nuestra aplicación. 
-(imagen)
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/1.png)
+
 
 El usuario podrá logearse  mediante un usuario que el haya creado o bien acceder desde las opciones que se ofrecen en nuestra aplicación mediante FACEBOOK o GMAIL.
-(imagen)
+![]()
 
 Si el usuario cuenta con algún local y desea darse a conocer entonces tendremos la opción de REGISTRAR LOCAL en la cual describirá ubicación, descripción, nombre de usuario con la cual le permitirá  poder fijar ubicación y más detalles del local. De igual manera se cuenta con la opción de un usuario normal, la cual es el consumidor.
-(imagen)
+![]()
 
  Si el usuario cuenta con local entonces contaremos con la siguiente ventana donde el usuario que desea dar a conocer el local pondrá los datos que se le pide. 
-(imagen)
+![]()
 
 Una vez que el usuario se haya registrado y logeado tendremos la siguiente ventana donde tendrá las opciones de mostrar detalladamente el local dando referencias de su local.
-(imagen)
+![]()
 
 
 Por último el usuario del local fijara los horarios en el que abren el local, tendrá la opción de poner si cuenta con servicio a domicilio o no, y los días que está abierto el local.
-(imagen)
+![]()
 
  Como último punto es como se muestra al usuario normal al momento de buscar algún local fijado o registrado desde nuestra aplicación donde el usuario tendrá la opción de ver los horarios, el menú del local, los días y una breve reseña del local. 
-(imagen)
+![]()
 
 Actualización de la aplicación 
 Conforme a los primeros diseños que se habían realizado para la aplicación y en su primera etapa de desarrollo de ha decido actualizar nuestra aplicación para esta segunda etapa de desarrollo.
-(imagen)
-(imagen)
+![]()
+![]()
 
 De igual manera se actualizo la vista de Home para cuando el usuario acceda a su cuenta. 
-(imagen)
-(imagen)
-(imagen)
+![]()
+![]()
+![]()
 
 Creamos una opción de perfil para que el usuario pueda modificar el nombre y asignar una foto para su perfil de usuario. 
-(imagen)
+![]()
 De igual manera creamos una opción para que el usuario pueda modificar su contraseña si es que así lo desea. 
-(imagen)
+![]()
 DIAGRAMA DE CLASES
 El diagrama de clase es un tipo de diagrama que nos permite realizar una estructura donde se describimos con los puntos más importantes con la cual contara nuestro software y la cual será base fundamentar para el buen funcionamiento, para el desarrollo de nuestra aplicación el diagrama de clases queda de la siguiente manera.
-(imagen)
+![]()
 
 DIAGRAMA DE SECUENCIA 
 El diagrama de secuencia es un tipo de diagrama usado para modelar interacción entre objetos en un sistema según sea su funcionalidad de dicho sistema, en este caso el diagrama de secuencias del proyecto es el siguiente:
-(imagen)
+![]()
 
 Vista de Datos (Diagrama Relacional)
-(imagen)
+![]()
 
 DIAGRAMA DE COMPONENTES
-(imagen)
+![]()
 
 DIAGRAMA DE ESTADOS
-(imagen)
-
+![]()
 DIAGRAMA DE DESPLIEGUE 
 Los diagramas de despliegue se utilizan para visualizar los procesadores nodos/dispositivos de hardware de un sistema, los enlaces de comunicación entre ellos y la colocación de los archivos de software en ese hardware. 
-(imagen)
+![]()
 
 
 # MODELO VISTA CONTROLADOR
@@ -125,7 +125,7 @@ Es un estilo de arquitectura de software que separa los datos de una aplicación
 
 # INTERFAZ
 Autenticación de usuario, se exigen dos requerimientos de información para ingresar al sistema correo electrónico y contraseña. Ingresar usuario y contraseña, de no estar registrado acceder a registro crear cuenta
-(imagen)
+![]()
 
 # Aplicación de la metodología SCRUM para el desarrollo
 Al implementar la metodología SCRUM se tiene como objetivo desarrollar la aplicación de una manera ágil generando entregas incrementales en lugar de realizar una planificación y ejecución completa del desarrollo del software. 
@@ -163,116 +163,115 @@ Esta metódica de trabajo promueve la innovación, motivación y compromiso del 
 # Sprint #1
 En el sprint #1 hemos llevado un control sobre los tiempos de diseño y control de tiempo mediante un scrum. 
  ## Front-End 
-(imagen)
-(imagen)
-(imagen)
+![]()
+![]()
+![]()
 
 En el sprint #1 también contamos con un Scrum de los tiempos de desarrollo de la parte del Back-End, en la cual incluye reuniones que se realiza constantemente con el equipo de desarrollo. 
 ## Back-End 
-(imagen)
-(imagen)
+![]()
+![]()
 
 Para crear nuestra aplicación vamos a utilizar y crear archivos que nos permitirá navegar entre los archivos y así cargar las rutas que definiremos para cada ventana que deseemos navegar, por lo que utilizaremos un modelo conocido como MVC (MODELO-VISTA-CONTROLADOR.). 
-(imagen)
+![]()
 A continuación mostramos la manera en la que se carga un controlador para luego poder visualizar nuestra vista.
-(imagen)
+![]()
 
 En la parte de modelo es donde se ejecutara todo el código QUERY de MYSQL como la carga de datos del formulario en nuestra aplicación y es donde hará el proceso de inserción a la base de datos.
-(imagen)
+![]()
 
 En el modelo de vista cargamos todos los archivos que se cargaran para que pueda ver el usuario cuando navegue en nuestra aplicación.
-(imagen)
+![]()
 
 Por ultimo realizamos prueba de nuestra aplicación que ya está en la web
-(imagen)
-(imagen)
+![]()
+![]()
 
 El cliente podrá registrarse o crear un nuevo usuario con características de su negocio. 
-(imagen)
+![]()
 
 Como podemos al registrar un nuevo usuario al igual que el local podemos ver que nuestro registro se almaceno correctamente a nuestra base de datos que tenemos de manara remota en Amazonaws.
-(imagen)
+![]()
 
 Visualizamos nuestra base de datos y podemos observar que el usuario se almaceno correctamente a nuestra base de datos y con la contraseña encriptada. 
 Como podemos ver al cargar un usuario tenemos acceso a nuestra página principal
-(imagen)
+![]()
 
 # Sprint #2 
 En nuestro sprint #2 hemos mejorado y trabajado en partes del diseño y la mejora de aplicación tanto en el Front-End y en el Back-End. Es por eso que retomamos el Scrum para medir los tiempos de rediseño y codificación para la aplicación.  
 ## Front-End 
-(imagen)
-(imagen)
-(imagen)
+![]()
+![]()
+![]()
 
 En el sprint #2 retomamos el Scrum del Back-End para reestructurar el código y mejorar la codificación de nuestra aplicación.  
 ## Back-End
-(imagen)
-(imagen)
+![]()
+![]()
 
 # Diseño de la aplicación final. 
 Se rediseño la aplicación por lo que nuestra página de inicio estará de la siguiente manera cuando el usuario acceda a nuestro link. 
-(imagen)
+![]()
 
 Al login solo le hizo un pequeño ajusto en la parte de redirección al registro. 
-(imagen)
+![]()
 
 Por ultimo a la venta de registrar se le modifico ya que solo queremos que el usuario registre un nombre de usuario y contraseña. 
-(imagen)
+![]()
 
 La ventana principal después del logeo será la siguiente y como de inicio cargara la vista home o Dashboard. 
-(imagen)
+![]()
 
 Contaremos con una sección de Historial donde el usuario podrá ver los productos que registre para su local.
-(imagen)
+![]()
 
 En nuestra siguiente sección será la parte donde el usuario fijara el local y de donde se encuentra el negocio. 
-(imagen)
+![]()
 
 Tendremos un panel para que el usuario pueda poner definir un nombre y una foto de perfil para que sea más amigable su instancia en la aplicación. 
-(imagen)
+![]()
 
 De igual manera tendremos una sección la cual le permitirá al usuario cambiar su contraseña por si no quiere seguir con el que se registró inicialmente. 
-(imagen)
+![]()
 
 # Codificación de Front-End 
 En la parte d front-end codificamos y diseñamos nuestras páginas web como se muestra a continuación. 
-(imagen)
-(imagen)
-(imagen)
+![]()
+![]()
+![]()
 
 # Codificación Back-End
 Tenemos todos los componentes para el funcionamiento de SQL asi como las vistas en nuestras páginas web. 
-(imagen)
-(imagen)
-(imagen)
+![]()
+![]()
+![]()
 
 En nuestra siguiente imagen es donde se realiza toda la parte de autentificación de los usuarios al momento de logearse con el nombre de usuario y contraseña. 
-(imagen)
-
+![]()
 Contamos con un archivo Js la cual es donde definimos las funciones y operaciones que se realizaran como en nuestro caso al momento que se registre, el usuario no exista etc. Son funciones para ser más intuitivo la aplicación.  
-(imagen)
+![]()
 
 
 Tenemos un archivo muy importante la cual nos permitió hacer muchas correcciones a nuestra aplicación siendo de mucha ayuda ya que es como hemos encontrado todos los bugs que íbamos generando a través del desarrollo de nuestra aplicación, y cómo podemos observar en la siguiente imagen obtuvimos un total de 32,628 errores. La cual logreamos completar y hacer que la aplicación final no tuviera fallas cuando se le entregue al usuario final.
-(imagen)
+![]()
 
 
 # Resultado final
 Hemos pruebas finales para comprobar si es funcional la aplicación. Hacemos un logeo para comprobar funcione nuestra aplicación y al momento de hacer el logeo nuestra sección de home  nos carga exitosamente. 
-(imagen)
+![]()
 
 Si nos dirigimos a la sección de Historial nos carga perfectamente y nos muestra información que hemos agregado y comprobamos que los datos se cargar perfectamente que están almacenados en nuestra base de datos. 
-(imagen)
+![]()
 
 Si nos dirigimos a la pare de Mapa podemos ver que nuestro mapa nos carga exitosamente que es donde el usuario podrá definir su ubicación del local.
 Nota: En la parte del mapa esta en desarrollo y en investigación para su implementación. 
-(imagen)
+![]()
  
 En nuestro panel de usuario que es el perfil es donde hemos definido un nombre y hemos cargado una foto la cual este se carga exitosamente al igual que el nombre y si podemos observar en la parte inferior izquierda se nos muestra el nombre y la foto de perfil. 
-(imagen)
+![]()
 
 En nuestra sección de Password nos carga bien nuestra interfaz para que el usuario cuando desee pueda modificar su contraseña si lo desea. 
-(imagen)
+![]()
 
  
 # Conclusión 
