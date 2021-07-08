@@ -2,7 +2,8 @@
 ## BIENVENIDOS 
 ***
 
-![](https://github.com/SistemasTecTlaxiaco/Software_Proyecto/blob/master/Imagenes/logo.png)
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/cb.png)
+
 ### **CB-24H** 
 
 Bienvenido a la **Wiki** de **CB24H**  en esta sección se llevará un control sobre la documentación general del proyecto escolar a realizar, para que así otras personas puedan ver y conocer como se realiza.
