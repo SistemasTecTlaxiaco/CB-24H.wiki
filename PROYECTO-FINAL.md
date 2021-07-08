@@ -41,31 +41,40 @@ En la ventana principal de nuestra aplicación se encontraran las ubicaciones de
 
 
 El usuario podrá logearse  mediante un usuario que el haya creado o bien acceder desde las opciones que se ofrecen en nuestra aplicación mediante FACEBOOK o GMAIL.
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/2.png)
 
 Si el usuario cuenta con algún local y desea darse a conocer entonces tendremos la opción de REGISTRAR LOCAL en la cual describirá ubicación, descripción, nombre de usuario con la cual le permitirá  poder fijar ubicación y más detalles del local. De igual manera se cuenta con la opción de un usuario normal, la cual es el consumidor.
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/3.png)
 
  Si el usuario cuenta con local entonces contaremos con la siguiente ventana donde el usuario que desea dar a conocer el local pondrá los datos que se le pide. 
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/4.png)
 
 Una vez que el usuario se haya registrado y logeado tendremos la siguiente ventana donde tendrá las opciones de mostrar detalladamente el local dando referencias de su local.
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/5.png)
 
 
 Por último el usuario del local fijara los horarios en el que abren el local, tendrá la opción de poner si cuenta con servicio a domicilio o no, y los días que está abierto el local.
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/6.png)
 
  Como último punto es como se muestra al usuario normal al momento de buscar algún local fijado o registrado desde nuestra aplicación donde el usuario tendrá la opción de ver los horarios, el menú del local, los días y una breve reseña del local. 
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/7.png)
 
 Actualización de la aplicación 
 Conforme a los primeros diseños que se habían realizado para la aplicación y en su primera etapa de desarrollo de ha decido actualizar nuestra aplicación para esta segunda etapa de desarrollo.
-![]()
-![]()
 
-De igual manera se actualizo la vista de Home para cuando el usuario acceda a su cuenta. 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/8.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/9.png)
+
+De igual manera se actualizo la vista de Home para cuando el usuario acceda a su cuenta.
+ 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/10.png)
 ![]()
 ![]()
 
