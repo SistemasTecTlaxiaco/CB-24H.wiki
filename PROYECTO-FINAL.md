@@ -157,7 +157,9 @@ Es un estilo de arquitectura de software que separa los datos de una aplicación
 
 # INTERFAZ
 Autenticación de usuario, se exigen dos requerimientos de información para ingresar al sistema correo electrónico y contraseña. Ingresar usuario y contraseña, de no estar registrado acceder a registro crear cuenta
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/21.png)
+
 
 # Aplicación de la metodología SCRUM para el desarrollo
 Al implementar la metodología SCRUM se tiene como objetivo desarrollar la aplicación de una manera ágil generando entregas incrementales en lugar de realizar una planificación y ejecución completa del desarrollo del software. 
@@ -195,25 +197,39 @@ Esta metódica de trabajo promueve la innovación, motivación y compromiso del 
 # Sprint #1
 En el sprint #1 hemos llevado un control sobre los tiempos de diseño y control de tiempo mediante un scrum. 
  ## Front-End 
-![]()
-![]()
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/22.png)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/23.png)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/24.png)
+
 
 En el sprint #1 también contamos con un Scrum de los tiempos de desarrollo de la parte del Back-End, en la cual incluye reuniones que se realiza constantemente con el equipo de desarrollo. 
 ## Back-End 
-![]()
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/25.png)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/26.png)
+
 
 Para crear nuestra aplicación vamos a utilizar y crear archivos que nos permitirá navegar entre los archivos y así cargar las rutas que definiremos para cada ventana que deseemos navegar, por lo que utilizaremos un modelo conocido como MVC (MODELO-VISTA-CONTROLADOR.). 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/27.png)
+
 A continuación mostramos la manera en la que se carga un controlador para luego poder visualizar nuestra vista.
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/28.png)
 
 En la parte de modelo es donde se ejecutara todo el código QUERY de MYSQL como la carga de datos del formulario en nuestra aplicación y es donde hará el proceso de inserción a la base de datos.
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/29.png)
 
 En el modelo de vista cargamos todos los archivos que se cargaran para que pueda ver el usuario cuando navegue en nuestra aplicación.
-![]()
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/30.png)
+
 
 Por ultimo realizamos prueba de nuestra aplicación que ya está en la web
 ![]()
