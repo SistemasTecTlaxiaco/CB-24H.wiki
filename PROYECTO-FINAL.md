@@ -311,34 +311,44 @@ En la parte d front-end codificamos y diseñamos nuestras páginas web como se m
 ![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/50.png)
 
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/51.png)
 
 # Codificación Back-End
-Tenemos todos los componentes para el funcionamiento de SQL asi como las vistas en nuestras páginas web. 
-![]()
-![]()
-![]()
+Tenemos todos los componentes para el funcionamiento de SQL asi como las vistas en nuestras páginas web.
+ 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/52.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/53.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/54.png)
 
 En nuestra siguiente imagen es donde se realiza toda la parte de autentificación de los usuarios al momento de logearse con el nombre de usuario y contraseña. 
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/55.png)
+
 Contamos con un archivo Js la cual es donde definimos las funciones y operaciones que se realizaran como en nuestro caso al momento que se registre, el usuario no exista etc. Son funciones para ser más intuitivo la aplicación.  
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/56.png)
 
 
 Tenemos un archivo muy importante la cual nos permitió hacer muchas correcciones a nuestra aplicación siendo de mucha ayuda ya que es como hemos encontrado todos los bugs que íbamos generando a través del desarrollo de nuestra aplicación, y cómo podemos observar en la siguiente imagen obtuvimos un total de 32,628 errores. La cual logreamos completar y hacer que la aplicación final no tuviera fallas cuando se le entregue al usuario final.
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/57.png)
 
 
 # Resultado final
 Hemos pruebas finales para comprobar si es funcional la aplicación. Hacemos un logeo para comprobar funcione nuestra aplicación y al momento de hacer el logeo nuestra sección de home  nos carga exitosamente. 
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/58.png)
 
 Si nos dirigimos a la sección de Historial nos carga perfectamente y nos muestra información que hemos agregado y comprobamos que los datos se cargar perfectamente que están almacenados en nuestra base de datos. 
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/59.png)
 
 Si nos dirigimos a la pare de Mapa podemos ver que nuestro mapa nos carga exitosamente que es donde el usuario podrá definir su ubicación del local.
 Nota: En la parte del mapa esta en desarrollo y en investigación para su implementación. 
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/60.png)
  
 En nuestro panel de usuario que es el perfil es donde hemos definido un nombre y hemos cargado una foto la cual este se carga exitosamente al igual que el nombre y si podemos observar en la parte inferior izquierda se nos muestra el nombre y la foto de perfil. 
 ![]()
