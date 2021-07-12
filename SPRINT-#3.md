@@ -339,6 +339,66 @@ Instalamos XAMPP para ocupar de sus servicios.
 ![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E27.png)
 
 ## 8. Configuración de ambiente remoto con GitHub y Heroku. 
+1. Abrimos nuestra carpeta para cargar nuestro archivo que tenemos de manera local, por lo que vamos a cargar a nuestro repositorio e GitHub a través de la consola de Git, para esto ocupamos Git init. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E28.png)
+
+2. Visualizamos archivos con Git status 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E29.png)
+
+3. Cargamos todos nuestros archivos y hacemos un commit –m “Archivos del proyecto”, para esto ocupamos el comando Git add. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E30.png)
+
+4. Cargamos los archivos al servidor remoto 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E31.png)
+
+5. Hacemos un git push –u develop que es nuestra rama para subir nuestro proyecto que está en local a Github
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E32.png)
+
+## Resultados
+Como podemos ver a continuación la aplicación se cargó con éxito
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E33.png)
+
+Base de datos online para poder realizar los registros desde la aplicación. Base de datos online free de Amazonaws.  
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E34.png)
+
+Una vez teniendo nuestro proyecto cargado en el servidor de GitHub la subiremos a un servidor o hosting web que para eso utilizaremos Heruko. Vinculamos con GitHub y seleccionamos nuestro repositorio. 
+ 
+Nota: Creamos una nueva app de nombre coffe-bar. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E35.png)
+
+Ya teniendo el repositorio y las ramas cargadas haremos un Deploy para subir al servidor web y así obtener el link. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E36.png)
+
+## 9. Probar el login final y validar con el cliente final. 
+Por ultimo realizamos prueba de nuestra aplicación que ya está en la web. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E37.png)
+
+Como podemos ver al cargar un usuario tenemos acceso a nuestra página principal. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E38.png)
+
+## Conclusión 
+Con la elaboración de esta práctica se tocaron todos los temas relacionados a la elaboración de proyectos, en este caso logramos trabajar de una manera más extensa y profunda lo que anteriormente conocimos como metodología SCRUM, conocimos y aprendimos lo que es una aplicación web responsiva y que ventajas tienen ante una aplicación web, es por ello que nuestro proyecto está enfocado a ser una aplicación web responsiva, dando a entender que queremos que esta funcione en cualquier plataforma y/o dispositivo, así mismo aprendimos sobre la seguridad en el lenguaje php y los comandos a utilizar para obtener un aplicación segura, encontramos la manera de convertir nuestros requisitos funcionales a historias de usuario, las cuales tienen que estar bien elaboradas para poder tomar las mejores decisiones en el equipo. Dentro de la metodología SCRUM para desarrollar este sistema, relacionamos los puntos más importantes como los sprint planning y backlog, así como el product backlog y estos los pusimos en práctica para así poder culminar esta parte y obtener un sistema de calidad como se nos fue requerido. Es muy importante seguir todo en el orden especifico e irnos basando en los ejemplos que se nos presenten para no tener dificultades en la elaboración de este tipo de trabajos. 
+
+## Fuentes bibliográficas  
+* https://www.scrum.org/resources/what-is-a-sprint-review
+* https://www.scrum.org/resources/blog/que-es-la-sprint-planning-y-que-flujo-sigue-para-el-equipo
+* https://proyectosagiles.org/lista-tareas-iteracion-sprint-backlog/ 
+* https://programacionymas.com/blog/scrum-product-backlog#:~:text=El%20product%20backlog%20en%20Scrum,al%20inicio%20de%20un%20proyecto
+* https://diego.com.es/seguridad-de-sesiones-en-php
+
+
+
 
 
 
