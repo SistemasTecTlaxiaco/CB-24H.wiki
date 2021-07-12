@@ -264,9 +264,81 @@ En Scrum existen 3 roles muy importantes : Product Owner, Scrum Master y Equipo 
 
 El SPRINT REVIEW (o Revisión del Sprint) es uno de los cinco eventos de 
 Scrum y se realiza al final del Sprint. Durante esta ceremonia se revisa el Incremento, es decir, lo que se realizó durante el Sprint, y se analizan los cambios que tuvo el Product Backlog. El principal objetivo del Sprint Review es obtener feedback de los Stakeholders para inspeccionar y evaluar el producto a fin de ajustar el Product Backlog. A lo largo de la Revisión del Sprint o Sprint Review participa todo el Equipo Scrum, es decir, el Product Owner, el Scrum Master, los Developers y los Stakeholders (los interesados clave, invitados por el Product Owner). El Scrum Master garantiza que el evento se realice y que los participantes comprendan su finalidad. 
+
 ¿Qué temas deben ser discutidos en el Sprint Review? 
 
+•	Características determinadas: Todo el equipo Scrum expone los elementos del Product Backlog que se han terminado y los que no. 
 
+•	Exposición del Incremento del producto: Los Developers presentan el Incremento de Producto, comentan qué problemas surgieron y de qué manera los afrontaron. 
+
+•	Estado actual y proyección del Backlog: El Product Owner habla acerca del Product Backlog en su estado actual y proyecta futuros objetivos y fechas de entrega basadas en esta nueva información. 
+
+•	Debate y análisis para el Sprint Planning: Todos los participantes debaten en base al análisis de cómo está el mercado y el uso potencial del producto, sobre qué hacer a continuación. De este modo la Sprint Review proporciona información de entrada valiosa para el próximo evento: la Sprint Planning. 
+
+•	Revisión del Release Plan: Se revisa y actualiza el Release Plan o plan de entregas del producto y los cambios que hayan podido surgir, como cambios en el presupuesto y las capacidades de el/los equipo/s. 
+
+El resultado del Sprint Review, luego de haber inspeccionado y haber recibido feedback sobre el Incremento. es un Product Backlog ajustado, listo para enfocarse en nuevas oportunidades para el siguiente Sprint. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E12.png)
+
+### 5.6 Utilizar el tablero de Kanban de GitHub con las actividades asignadas a Front end 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E13.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E14.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E15.png)
+
+Back End
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E16.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E17.png)
+
+## 6. Diseñar y mejorar el mockup que fue realizado en el sprint anterior, validarlo con el cliente
+En el sprint anterior se realizó el diseño de prototipo de nuestro proyecto CB24H, para esta ocasión se mejoró el diseño implementando más estilo y presentación. 
+* Para esta parte es necesario que el usuario que cuenta con un local inicie sesión dándole clic en la parte que se resalta. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E18.png)
+
+* Seguido aparecerá el siguiente recuadro, si el usuario ya tiene una cuenta ingresa sus datos y le da clic en el botón login, en caso de que aún no tenga cuenta le da clic en el botón registrarse. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E19.png)
+
+* Para que el usuario registre su local rellenara los siguientes datos, ya echo esto continuara dándole clic al botón Continuar. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E20.png)
+
+* Una vez que el usuario ya se haya registrado puede iniciar sesión, así también la opción de registrarse ya no aparecerá. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E21.png)
+
+* Por ultimo como el usuario ya ha creado su cuenta podrá acceder a la siguiente ventana. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E22.png)
+
+## 7. Configuración de ambiente local con Xampp y git para codificar el login en computadoras locales.
+Instalamos XAMPP para ocupar de sus servicios. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E23.png)
+
+1.	Ejecutamos la aplicación XAMPP en nuestro equipo para ocupar el servidor local de Apache. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E24.png)
+
+2.	Activamos los servicios de Apache y MySQL para que de esta manera poder cargar nuestros archivos al navegador, y así también para realizar pruebas con la base de datos. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E25.png)
+
+3.	En esta parte está corriendo nuestro Localhost de manera local, para ocupar este servicio nos dirigimos a nuestro navegador y en la barra de búsqueda escribimos localhost/“nombre de la carpeta”. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E26.png)
+
+4.	Para poder correr nuestro proyecto tenemos que crear nuestra carpeta en la siguiente ruta C:\xampp\htdocs para que de esta manera se pueda ejecutar en el navegador con la ayuda de Apache. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/F-E27.png)
+
+## 8. Configuración de ambiente remoto con GitHub y Heroku. 
 
 
 
