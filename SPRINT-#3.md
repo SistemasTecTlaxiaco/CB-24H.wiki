@@ -12,8 +12,7 @@
 > 3. Seguridad de App con sesiones en PHP y encriptación de datos	 
 > 4. Convertir los requisitos funcionales a Historias de Usuario	 
 > 5. Aplicación de la metodología SCRUM para el desarrollo del login y el sistema a desarrollar	
-> 6. Diseñar y mejorar el mockup que fue realizado en el sprint anterior, validarlo con 	
-> el cliente	
+> 6. Diseñar y mejorar el mockup que fue realizado en el sprint anterior, validarlo con el cliente	
 > 7. Configuración de ambiente local con Xampp y git para codificar el login en computadoras locales
 > 8. Configuración de ambiente remoto con GitHub y Heroku	
 > 1. Resultados	
@@ -398,8 +397,210 @@ Con la elaboración de esta práctica se tocaron todos los temas relacionados a 
 * https://diego.com.es/seguridad-de-sesiones-en-php
 
 
+# Contenido 
+**Introducción**
 
+**Objetivo de la práctica**
 
+**Materiales**
 
+> 1. Seguridad de App con sesiones en PHP y encriptación de datos.
+> 2. Diseñar la base de datos
+> > 2.1 Diseño de tablas con campos y atributos
+
+> > 2.2 Procedimientos y funciones.
+> 3. Aplicación de la metodología SCRUM para el desarrollo
+> 4. Diseñar y mejorar el mockup que fue realizado en el sprint anterior, validarlo con el cliente
+> 5. Configuración de ambiente remoto con GitHub y Heruko.
+> 6. Probar el login final y validar con el cliente final.
+> 7. Realizar según la aplicación que se vaya a realizar el Módulo 1 ya sea (clientes, artículos, compras, etc.)
+
+> Link de la aplicación
+
+> Conclusión
+
+> Bibliografías
+
+## Introducción 
+El Backend, también conocido como CMS o Backoffice, es la parte de la app que el usuario final no puede ver. Su función es acceder a la información que se solicita, a través de la app, para luego combinarla y devolverla al usuario final.
+
+Acceder a la información que se pide, a través de la app: cuando usamos una aplicación móvil pedimos información de manera continua, no importa si la app es de búsqueda de información, un juego o una red social. Esto implica que una parte de la app (el Backend), tiene que ser capaz de encontrar y acceder a la información que solicitemos. El proceso de búsqueda de datos no es fácil, ya que estos se almacenan en grandes bases de datos (en plural), que se encuentran, además, protegidos para no exponer lo que en nuestra área se denomina información sensible. En este punto, un Backend bien diseñado debe ser capaz no sólo de encontrar la información precisa que el usuario requiere, sino también de acceder a ella de manera segura.
+
+Combinar la información encontrada y transformarla: Una vez encontrada, el Backend combina la información para que resulte útil al usuario. Pongamos, como ejemplo, una aplicación de transporte y una orden de búsqueda: “cómo llegar del trabajo a casa”.
+
+Devolver la información al usuario: Finalmente, el Backend envía la información relevada de vuelta al usuario. Pero, ¿cuántos usuarios son capaces de leer datos escritos en código puro? Pocos. Es por ello que el Backend necesita de traductores capaces de convertir los datos escritos en código a lenguaje humano. Es aquí donde intervienen las famosas APIs, trabajando en conjunto con el Frontend.
+
+En pocas palabras, las APIs son las herramientas encargadas de transportar la información desde el Backend hasta el Frontend, que es donde el proceso final de traducción toma forma, y donde la información escrita en código se convierte en los diseños, las imágenes, las letras y los botones que el usuario final entiende y con los que puede interactuar.
+
+Este proceso es hecho por en Frontend en dos fases, que tienen lugar en dos subcapas que conforman su estructura:
+
+La subcapa lógica, relacionada con el lenguaje específico, en el que la app ha sido desarrollada. Como ya sabemos, las apps pueden ser desarrolladas para distintos sistemas operativos -iOS, Android, WindowsPhone…- que requieren ser escritas en distintos lenguajes de código. En este punto, la subcapa lógica del Frontend se encarga de hacer una primera traducción del lenguaje en el que las APIs envían la información al lenguaje específico de cada sistema operativo. Este es un proceso que, a pesar de ocurrir en el Frontend de nuestra app, el usuario final no ve. Podríamos llamarlo el “Backend del Fronted”
+
+## Objetivo
+* Rediseñar Mockups
+* Diagrama de base de datos
+* Codificación
+* Pruebas locales(XAMPP)
+* Pruebas remotas(Gity GitHub)
+* Servidor en la nube base de datos
+* Subir aplicación a Heruko
+
+## Materiales
+* Internet
+* Computadora
+* Visual Studio Code.
+* XAMPP
+* Git
+* GitHub
+* Heruko
+* AMAZONAWS
+
+## 1. Seguridad de App con sesiones en PHP y encriptación de datos.
+Para que los datos de nuestros usuarios no corran peligro hemos encriptado sus contraseñas mediante hash5 la cual convierte sus contraseñas en caracteres ofreciendo una mejor seguridad de los datos y así evitar que hagan una inyección de SQL.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-01.png)
+
+Para estar seguros de que esto funciona hemos realizado una prueba para comprobar que al momento de guardar un usuario este se esté encriptado. Como podemos ver a continuación efectivamente se han encriptado exitosamente.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-02.png)
+
+## 2. Diseñar la base de datos
+Para nuestra base de datos diseñamos un modelo ER para la conexión entre tablas que contara un usuario y de qué manera se conectan los campos en la aplicación.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-03.png)
+
+### 2.1 Diseño de tablas con campos y atributos
+Una vez creada el modelo de ER crearemos los campos de cada una de nuestras tablas.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-04.png)
+
+Revisamos que los campos del se hayan creado conforme al modelo ER.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-05.png)
+
+Seguimos los pasos anteriores y creamos todas nuestras tablas para nuestra aplicación. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-06.png)
+
+### 2.2 Procedimientos y funciones.
+Para crear nuestra aplicación vamos a utilizar y crear archivos que nos permitirá navegar entre los archivos y así cargar las rutas que definiremos para cada ventana que deseemos navegar, por lo que utilizaremos un modelo conocido como MVC (MODELO-VISTA-CONTROLADOR.)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-07.png)
+
+A continuación mostramos la manera en la que se carga un controlador para luego poder visualizar nuestra vista.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-08.png)
+
+En la parte de modelo es donde se ejecutara todo el código QUERY de MYSQL como la carga de datos del formulario en nuestra aplicación y es donde hará el proceso de inserción a la base de datos.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-09.png)
+
+En el modelo de vista cargamos todos los archivos que se cargaran para que pueda ver el usuario cuando navegue en nuestra aplicación. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-10.png)
+
+## 3. Aplicación de la metodología SCRUM para el desarrollo
+Al implementar la metodología SCRUM se tiene como objetivo desarrollar la aplicación de una manera ágil generando entregas incrementales en lugar de realizar una planificación y ejecución completa del desarrollo del software.
+Para el desarrollo de la aplicación web que permitirá el cálculo automático de horas extra para los conductores de una empresa de transporte se definió la metodología ágil scrum, la cual acelerará las entregas del proyecto para así suplir de manera rápida la necesidad que tiene esta empresa.
+### Estructura
+El documento se divide en una serie de capítulos que a su vez se subdividen en apartados. Los capítulos son los siguientes:
+> 1. Introducción: da una visión global del proyecto, exponiendo los objetivos a alcanzar, él porque de la realización de este proyecto y el contexto.
+> 2. Análisis del sistema: es un estudio previo al desarrollo en el cual se detalla las propiedades del sistema y los elementos que se deben desarrollar.
+> 3. Desarrollo del sistema: en este capítulo se detalla todo lo relativo al propio desarrollo del proyecto.
+> 4. Planificación y presupuesto: se expone la planificación previa basada en las estimaciones para la duración del proyecto y se realiza un pequeño análisis económico de éste para hallar el coste final de su realización.
+> 5. Conclusiones: último capítulo del documento en el cual se plasman las conclusiones extraídas después de la finalización del proyecto, tanto personales como de resultados. 
+También se proponen desarrollos futuros que enriquezcan al sistema.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-11.png)
+
+## 4. Diseñar y mejorar el mockup que fue realizado en el sprint anterior, validarlo con el cliente
+En el sprint anterior se realizó el diseño de prototipo de nuestro proyecto CB24H, para esta ocasión se mejoró el diseño implementando más estilo y presentación.
+* * Para esta parte es necesario que el usuario que cuenta con un local inicie sesión dándole clic en la parte que se resalta.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-12.png)
+
+* * Seguido aparecerá el siguiente recuadro, si el usuario ya tiene una cuenta ingresa sus datos y le da clic en el botón login, en caso de que aún no tenga cuenta le da clic en el botón registrarse
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-13.png)
+
+* * Para que el usuario registre su local rellenara los siguientes datos, ya hecho esto continuara dándole clic al botón Continuar.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-14.png)
+
+* * Una vez que el usuario ya se haya registrado puede iniciar sesión, así también la opción de registrarse ya no aparecerá.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-15.png)
+
+* *  Por ultimo como el usuario ya ha creado su cuenta podrá acceder a la siguiente ventana.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-16.png)
+
+## 5. Configuración de ambiente remoto con GitHub y Heruko.
+Abrimos nuestra carpeta para cargar nuestro archivo que tenemos de manera local, por lo que vamos a cargar a nuestro repositorio e GitHub a través de la consola de Git.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-17.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-18.png)
+
+Cargamos todos nuestros archivos y hacemos un commit –m “Archivos del protecto”….
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-19.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-20.png)
+
+Hacemos un git push –u develop que es nuestra rama para subir nuestro proyecto que está en local a Github
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-21.png)
+
+Resultado: Como podemos ver a continuación la aplicación se cargó con éxito. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-22.png)
+
+Base de datos online para poder realizar los registros desde la aplicación. Base de datos online free de Amazonaws. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-23.png)
+
+Una vez teniendo nuestro proyecto cargado en el servidor de GitHub la subiremos a un servidor o hosting web que para eso utilizaremos Heruko. Vinculamos con GitHub y seleccionamos nuestro repositorio. 
+Nota: Creamos una nueva app de nombre coffe-bar.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-24.png)
+
+Ya teniendo el repositorio y las ramas cargadas haremos un Deploy para subir al servidor web.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-25.png)
+
+## 6. Probar el login final y validar con el cliente final.
+Por ultimo realizamos prueba de nuestra aplicación que ya está en la web. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-26.png)
+
+Como podemos ver al cargar un usuario tenemos acceso a nuestra pagina principal
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-27.png)
+
+## 7. Realizar según la aplicación que se vaya a realizar el Módulo 1 ya sea (clientes, artículos, compras, etc.)
+El cliente podrá registrarse o crear un nuevo usuario con características de su negocio.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-28.png)
+
+Como podemos al registrar un nuevo usuario al igual que el local podemos ver que nuestro registro se almaceno correctamente a nuestra base de datos que tenemos de manera remota en Amazonaws.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-29.png)
+
+Visualizamos nuestra base de datos y podemos observar que el usuario se almaceno correctamente a nuestra base de datos y con la contraseña encriptada.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Imagenes/BE-30.png)
+
+## Link de la aplicación 
+https://coffe-bar.herokuapp.com/
+
+## Conclusión
+En la creación de la aplicación hemos utilizado un modelo MVC (MODELO-VISTACONTROLADOR) la cual nos permite un mejor tener un control para nuestros usuarios y de igual manera una mejor arquitectura de software que nos permiten clasificar mejor nuestra información, como lo es la lógica del sistema y la interfaz que se le presenta al usuario final. Las pruebas y controles de nuestra aplicación la hemos trabajado tanto de manera local como remota. De manera local hemos trabajado con un servidor local xampp la cual nos permite realizar pruebas de nuestra aplicación desde un localhost y así poder obtener buenos resultados antes de subirlo a un servidor web, por otro lado para realizar actualizaciones o modificaciones a la aplicación hemos utilizado las herramientas Git hash here la cual es una herramienta muy potente que nos ayuda a hacer actualizaciones al repositorio remoto y llevar un control de commits. De igual manera para tener un servicio de base d datos en la nube hemos utilizado una Base de datos en la nube para la inserción 
+de datos en nuestra aplicación la cual hemos utilizado una versión gratuita de amazonaws en Mysql. Teniendo todos estos requisitos hemos subido la aplicación a un servidor gratuito la cual nos permite subir nuestras aplicaciones, el servidor se llama Heruko la cual tiene una versión gratuita que nos basta para subir aplicaciones a su servidor web.
+
+## Bibliografías
+* Servidor heruko. (s. f.). Heruko. Recuperado 26 de mayo de 2021, de https://id.heroku.com/login
+* Repositorio remoto. (s. f.). GitHub. Recuperado 26 de mayo de 2021, de https://github.com
+* Servidor local. (s. f.). https://www.apachefriends.org/es/index.html. Recuperado 26 de mayo de 2021, de https://www.apachefriends.org/es/index.html
 
 
