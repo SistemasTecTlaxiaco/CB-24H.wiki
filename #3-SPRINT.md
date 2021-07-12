@@ -1,4 +1,5 @@
-# Contenido 
+# FRONT - END
+##  Contenido 
 
 **Objetivo**
 	
@@ -396,8 +397,9 @@ Con la elaboración de esta práctica se tocaron todos los temas relacionados a 
 * https://programacionymas.com/blog/scrum-product-backlog#:~:text=El%20product%20backlog%20en%20Scrum,al%20inicio%20de%20un%20proyecto
 * https://diego.com.es/seguridad-de-sesiones-en-php
 
+# BACK - END
 
-# Contenido 
+##  Contenido 
 **Introducción**
 
 **Objetivo de la práctica**
