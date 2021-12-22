@@ -1,5 +1,6 @@
+#Producto DRS
 
-# INTRODUCCIÓN 
+## INTRODUCCIÓN 
 Mediante este documentos se pretende realizar un informe sobre todos los puntos generales con las cuales se aplicaran en la aplicación y la forma en la que estará estructurara o bien la arquitectura de la aplicación como el prototipo, diseño (mockups) y la actualización de este mismo, la  base de datos ya no se le realizara ninguna modificación ya que la estructura ya está definida, codificación, etc. De igual manera vamos a comprender la estructura del MODELO VISTA CONTROLADOR o bien MVC con la cual vamos a trabajar para estructurar nuestra aplicación y de igual manera conocer que es MVC y para que nos sirve este modelo.`
 `También se documentara la codificación del Front-End y el Back-End  del desarrollo de la aplicación que será desarrollado mediante arquitectura MVC y realizar pruebas para que la aplicación sea funcional. 
 
