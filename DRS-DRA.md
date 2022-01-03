@@ -975,3 +975,9 @@ OCTAVA. - LUGAR DE EJECUCIÓN.
 Las clausulas establecidas en este contrato son meramente demostrativas, como muestra de satisfacción y conformidad, cada uno de los involucrados en este contrato firman en acuerdo mutuo en La Heroica Ciudad de Tlaxiaco Oaxaca a 17 de diciembre de 2021.
 
 ![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img196.jpg)
+
+ACRÓNIMOS
+•	(DRS) - Documento de Requisitos del Sistema
+•	(DRA) - Documento Arquitectura de Software
+•	(CMMI) - Capability Maturity Model Integration
+•	(EDT) - Estructura de Descomposición del Trabajo
