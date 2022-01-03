@@ -430,3 +430,548 @@ Ya creado nuestra cuenta procedemos a agregar nuestro proyecto con la cual vamos
 
 ![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG1/img99.jpg)
 
+* Después de unos segundos nos aparecerá una ventana de bienvenida y una pequeña recomendación.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img100.jpg)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img101.jpg)
+
+* Ya leído la bienvenida y recomendación, nos dirigimos a la pestaña de casos de prueba y le damos clic al botón de Agregar sección.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img102.jpg)
+
+* Seguido nos aparecerá la siguiente ventana a la cual rellenaremos para agregar una sección. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img103.jpg)
+
+
+* Seguido procedemos a agrega un caso de prueba de la siguiente manera y también nos daremos cuenta se agregó nuestra sección.
+ 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img104.jpg)
+
+* Cuando le demos clic al botón de Agregar casos de prueba nos aparecerá lo siguiente y rellenamos el recuadro remarcado de la siguiente manera
+ 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img105.jpg)
+
+5.1 PRECONDICIÓN
+Para esta parte nos dirigimos al recuadro remarcado donde insertaremos la o las condiciones previas.
+ 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img106.jpg)
+
+5.2 PASO 1, PASO 2, PASO 3.
+Para esta parte insertaremos los pasos necesarios para ejecutar el caso de prueba.
+ 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img107.jpg)
+
+5.3 POSTCONDICIÓN
+Insertaremos el resultado esperado después de ejecutar el caso de prueba ya rellenado todo le damos clic en el botón verde que dice Agregar casos de prueba.
+ 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img108.jpg)
+
+Como podemos ver ya nos aparece los demás componentes de nuestro caso de prueba.
+
+SE DEBE SE CORRER EL TEST CASE SI HUBIESE ALGÚN ERROR SE CAPTURA UNA INCIDENCIA EN GITHUB EN EL TABLERO DE KANBAN Y SE DEBE ASIGNAR EL BUG A ALGÚN MIEMBRO DEL EQUIPO Y ARREGLARLO.
+Una vez agregado los casos de prueba, nos dirigimos a la pestaña de EJECUCIÓN DE PRUEBAS Y RESULTADOS, donde encontraremos nuestro proyecto para poder realizar el caso de pruebas y le damos clic.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img109.jpg)
+
+Este nos dirigirá a la siguiente ventana donde pasaremos a realizar las pruebas.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img110.jpg)
+
+Le daremos clic sobre el siguiente recuadro.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img111.jpg)
+
+A lo cual este nos va a desplegar sus propiedades que anteriormente insertamos.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img112.jpg)
+
+En la parte inferior de las propiedades podremos encontrar la pestaña de RESULTADOS & COMENTARIOS con sus respectivos botones.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img113.jpg)
+
+
+Resultado 
+Como podemos ver, nos marca un 67% de casos aprobados a lo cual se ira mejorando para poder dar un porcentaje más elevado.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img114.jpg)
+
+
+COSTO DE DESARROLLO DEL PROYECTO
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img115.jpg)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img116.jpg)
+
+
+ROL Y PERFIL DEL EQUIPO DE DESARROLLO
+| **Integrantes** | **Rol**
+|------------|-----|
+|**`Samuel José Antonio`** |[[Lider de Proyecto]] :man_artist: 🧥  
+|**`María Concepción García Castro`**  |[[Tester]] :mag: :shipit:        
+|**`Ana Laura Aparicio Hernández`**		|[[Diseñadora]] :1234: :art:                        
+|**`Elvis Cruz Bautista`** |[[Programador y Analista]] :computer: :man_technologist: 
+
+
+
+PRODUCTO DRA
+MODELO DE CLASES 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img117.jpg)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img118.jpg)
+
+
+
+2.	DIAGRAMA DE SECUENCIAS 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img119.jpg)
+
+
+
+INTERFAZ GRAFICA DE LA APLICACIÓN  
+Prototipo (Mockups) en ADOBE XD  
+En la ventana principal de nuestra aplicación se encontrarán las ubicaciones de los locales registrados desde nuestra aplicación.
+# INTERFAZ GRAFICA DE LA APLICACIÓN 
+## Prototipo (Mockups) en ADOBE XD 
+En la ventana principal de nuestra aplicación se encontraran las ubicaciones de los locales registrados desde nuestra aplicación. 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/1.png)
+
+
+El usuario podrá logearse  mediante un usuario que el haya creado o bien acceder desde las opciones que se ofrecen en nuestra aplicación mediante FACEBOOK o GMAIL.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/2.png)
+
+Si el usuario cuenta con algún local y desea darse a conocer entonces tendremos la opción de REGISTRAR LOCAL en la cual describirá ubicación, descripción, nombre de usuario con la cual le permitirá  poder fijar ubicación y más detalles del local. De igual manera se cuenta con la opción de un usuario normal, la cual es el consumidor.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/3.png)
+
+ Si el usuario cuenta con local entonces contaremos con la siguiente ventana donde el usuario que desea dar a conocer el local pondrá los datos que se le pide. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/4.png)
+
+Una vez que el usuario se haya registrado y logeado tendremos la siguiente ventana donde tendrá las opciones de mostrar detalladamente el local dando referencias de su local.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/5.png)
+
+
+Por último el usuario del local fijara los horarios en el que abren el local, tendrá la opción de poner si cuenta con servicio a domicilio o no, y los días que está abierto el local.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/6.png)
+
+ Como último punto es como se muestra al usuario normal al momento de buscar algún local fijado o registrado desde nuestra aplicación donde el usuario tendrá la opción de ver los horarios, el menú del local, los días y una breve reseña del local. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/7.png)
+
+Actualización de la aplicación 
+Conforme a los primeros diseños que se habían realizado para la aplicación y en su primera etapa de desarrollo de ha decido actualizar nuestra aplicación para esta segunda etapa de desarrollo.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/8.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/9.png)
+
+De igual manera se actualizo la vista de Home para cuando el usuario acceda a su cuenta.
+ 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/10.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/11.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/12.png)
+
+
+Creamos una opción de perfil para que el usuario pueda modificar el nombre y asignar una foto para su perfil de usuario. 
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/13.png)
+
+
+De igual manera creamos una opción para que el usuario pueda modificar su contraseña si es que así lo desea. 
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/14.png)
+
+DIAGRAMA DE CLASES
+El diagrama de clase es un tipo de diagrama que nos permite realizar una estructura donde se describimos con los puntos más importantes con la cual contara nuestro software y la cual será base fundamentar para el buen funcionamiento, para el desarrollo de nuestra aplicación el diagrama de clases queda de la siguiente manera.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/15.png)
+
+
+DIAGRAMA DE SECUENCIA 
+El diagrama de secuencia es un tipo de diagrama usado para modelar interacción entre objetos en un sistema según sea su funcionalidad de dicho sistema, en este caso el diagrama de secuencias del proyecto es el siguiente:
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/16.png)
+
+Vista de Datos (Diagrama Relacional)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/17.png)
+
+
+DIAGRAMA DE COMPONENTES
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/18.png)
+
+
+DIAGRAMA DE ESTADOS
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/19.png)
+
+DIAGRAMA DE DESPLIEGUE 
+Los diagramas de despliegue se utilizan para visualizar los procesadores nodos/dispositivos de hardware de un sistema, los enlaces de comunicación entre ellos y la colocación de los archivos de software en ese hardware. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/20.png)
+
+
+# MODELO VISTA CONTROLADOR
+
+Es un estilo de arquitectura de software que separa los datos de una aplicación, la interfaz de usuario, y la lógica de control en tres componentes distintos.
+* 	El Modelo que contiene una representación de los datos que maneja el sistema, su lógica de negocio, y sus mecanismos de persistencia.
+* 	La Vista, o interfaz de usuario, que compone la información que se envía al cliente y los mecanismos interacción con éste.
+* 	El Controlador, que actúa como intermediario entre el Modelo y la Vista, gestionando el flujo de información entre ellos y las transformaciones para adaptar los datos a las necesidades de cada uno.
+
+## El modelo es el responsable de:
+*	Acceder a la capa de almacenamiento de datos. Lo ideal es que el modelo sea independiente del sistema de almacenamiento.
+*	Define las reglas de negocio (la funcionalidad del sistema). Un ejemplo de regla puede ser: "Si la mercancía pedida no está en el almacén, consultar el tiempo de entrega estándar del proveedor".
+*	Lleva un registro de las vistas y controladores del sistema.
+*	Si estamos ante un modelo activo, notificará a las vistas los cambios que en los datos pueda producir un agente externo (por ejemplo, un fichero por lotes que actualiza los datos, un temporizador que desencadena una inserción, etc.).
+
+
+## El controlador es responsable de:
+*	Recibe los eventos de entrada (un clic, un cambio en un campo de texto, etc.).
+*	Contiene reglas de gestión de eventos, del tipo "SI Evento Z, entonces Acción W". Estas acciones pueden suponer peticiones al modelo o a las vistas. Una de estas peticiones a las vistas puede ser una llamada al método "Actualizar ()". Una petición al modelo puede ser "Obtener_tiempo_de_entrega ( nueva_orden_de_venta )".
+## Las vistas son responsables de:
+*	Recibir datos del modelo y los muestra al usuario.
+*	Tienen un registro de su controlador asociado (normalmente porque además lo instancia).
+*	Pueden dar el servicio de "Actualización ()", para que sea invocado por el controlador o por el modelo (cuando es un modelo activo que informa de los cambios en los datos producidos por otros agentes).
+
+**Capa de Interfaz Gráfica:** Es la capa que presenta todo lo que el usuario puede observar, interactuar, utilizar, consultar datos del sistema. Dependiendo el tipo de usuario, la interacción con el sistema se restringe y la interfaz cambia.
+
+**Capa de Lógica:** En esta capa se reciben las llamadas al sistema para realizar la conexión entre la interfaz gráfica y la base de datos.
+
+**Capa de Persistencia:** Esta permite las conexiones de la base de datos con la interfaz gráfica, es la que ejecutan el comando de llamas al sistema.
+
+
+# INTERFAZ
+Autenticación de usuario, se exigen dos requerimientos de información para ingresar al sistema correo electrónico y contraseña. Ingresar usuario y contraseña, de no estar registrado acceder a registro crear cuenta
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/21.png)
+
+
+# Aplicación de la metodología SCRUM para el desarrollo
+Al implementar la metodología SCRUM se tiene como objetivo desarrollar la aplicación de una manera ágil generando entregas incrementales en lugar de realizar una planificación y ejecución completa del desarrollo del software. 
+Para el desarrollo de la aplicación web que permitirá el cálculo automático de horas extra para los conductores de una empresa de transporte se definió la metodología ágil scrum, la cual acelerará las entregas del proyecto para así suplir de manera rápida la necesidad que tiene esta empresa.
+
+## Estructura
+El documento se divide en una serie de capítulos que a su vez se subdividen en apartados. Los
+Capítulos son los siguientes:
+1. 	Introducción: da una visión global del proyecto, exponiendo los objetivos a alcanzar, 	él porque de la realización de este proyecto y el contexto.
+1. 	Análisis del sistema: es un estudio previo al desarrollo en el cual se detalla las 	propiedades del sistema y los elementos que se deben desarrollar.
+1. 	Desarrollo del sistema: en este capítulo se detalla todo lo relativo al propio desarrollo 	del proyecto.
+1. 	Planificación y presupuesto: se expone la planificación previa basada en las 	estimaciones para la duración del proyecto y se realiza un pequeño análisis 	económico de éste para hallar el coste final de su realización.
+1. 	Conclusiones: último capítulo del documento en el cual se plasman las conclusiones 	extraídas después de la finalización del proyecto, tanto personales como de 	resultados.
+
+También se proponen desarrollos futuros que enriquezcan al sistema
+Scrum es una metodología ágil y flexible para gestionar el desarrollo de software, cuyo principal objetivo es maximizar el retorno de la inversión para su empresa (ROI). Se basa en construir primero la funcionalidad de mayor valor para el cliente y en los principios de inspección continua, adaptación, auto-gestión e innovación. Con la metodología Scrum el cliente se entusiasma y se compromete con el proyecto dado que lo ve crecer iteración a iteración. Asimismo le permite en cualquier momento realinear el software con los objetivos de negocio de su empresa, ya que puede introducir cambios funcionales o de prioridad en el inicio de cada nueva iteración sin ningún problema.
+Esta metódica de trabajo promueve la innovación, motivación y compromiso del equipo que forma parte del proyecto, por lo que los profesionales encuentran un ámbito propicio para desarrollar sus capacidades. 
+
+# Beneficios
+•	**Cumplimento de expectativas:** El cliente establece sus expectativas indicando el valor que le aporta cada requisito / historia del proyecto, el equipo los estima y con esta información el Product Owner establece su prioridad. De manera regular, en las demos de Sprint el Product Owner comprueba que efectivamente los requisitos se han cumplido y transmite se feedback al equipo.
+
+•	**Flexibilidad a cambios:** Alta capacidad de reacción ante los cambios de requerimientos generados por necesidades del cliente o evoluciones del mercado. La metodología está diseñada para adaptarse a los cambios de requerimientos que conllevan los proyectos complejos.
+•	Reducción del Time to Market: El cliente puede empezar a utilizar las funcionalidades más importantes del proyecto antes de que esté finalizado por completo.
+
+•	**Mayor calidad del software:** La metódica de trabajo y la necesidad de obtener una versión funcional después de cada iteración, ayuda a la obtención de un software de calidad superior.
+
+•	**Mayor productividad:** Se consigue entre otras razones, gracias a la eliminación de la burocracia y a la motivación del equipo que proporciona el hecho de que sean autónomos para organizarse.
+
+•	**Maximiza el retorno de la inversión (ROI):** Producción de software únicamente con las prestaciones que aportan mayor valor de negocio gracias a la priorización por retorno de inversión.
+
+•	**Predicciones de tiempos:** Mediante esta metodología se conoce la velocidad media del equipo por sprint (los llamados puntos historia), con lo que consecuentemente, es posible estimar fácilmente para cuando se dispondrá de una determinada funcionalidad que todavía está en el Backlog.
+
+•	**Reducción de riesgos:** El hecho de llevar a cabo las funcionalidades de más valor en primer lugar y de conocer la velocidad con que el equipo avanza en el proyecto, permite despejar riesgos eficazmente de manera anticipada. 
+
+## VISTAS DE CASOS DE USOS
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img141.jpg)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img141.jpg)
+
+
+VISTAS DE PROCESO
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img144.jpg)
+
+VISTAS DE IMPLEMENTACIÓN
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img145.jpg)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img146.jpg)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img147.jpg)
+
+GESTIÓN DE REPOSITORIOS SERVIDOR DE PRODUCCIÓN
+
+La nube es el servicio de almacenamiento de datos a servidores localizados en la red. Esta modalidad permite subir, abrir, modificar o usar programas y archivos a través de una conexión sin la necesidad de que se encuentren en el almacenamiento del dispositivo que usas para el proyecto.
+Heroku es una plataforma como servicio de computación en la nube la cual ha extendido su soporte a numerosos lenguajes y aplicaciones que ofrecen una mayor flexibilidad y agilidad a la hora de construir aplicaciones en este entorno de desarrollo.
+1.	Creación de una nueva aplicación en Heroku
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img148.jpg)
+
+2.	Vinculación de Git Hub con Heroku para desplegar el dominio del sistema a desarrollar.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img149.jpg)
+
+3.	Seguido buscamos nuestro repositorio para poder vincularlo, para esto le damos a la opción de Conectar.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img150.jpg)
+
+4.	Seguido nos aparecerá la siguiente indicando que la coneion se realizo con éxito. 
+ 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img151.jpg)
+
+5.	Posteriormente procedemos a habilitar implementaciones automáticas desde la rama principal o main, en el recuadro rojo se ilustra que la acción fue exitosa.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img152.jpg)
+
+METODOLOGÍA DE DESARROLLO
+A la hora de poner en marcha un proyecto, toda empresa debe asegurar que el equipo implicado conoce sus tareas y plazos de tiempo de entrega. Scrum es una metodología de trabajo que nos ayuda a conseguirlo y que, además, permite agilizar la entrega de valor al cliente en iteraciones cortas de tiempo. La metodología Scrum es un marco de trabajo o framework que se utiliza dentro de equipos que manejan proyectos complejos. Es decir, se trata de una metodología de trabajo ágil que tiene como finalidad la entrega de valor en períodos cortos de tiempo y para ello se basa en tres pilares: la transparencia, inspección y adaptación. Esto permite al cliente, junto con su equipo comercial, insertar el producto en el mercado pronto, rápido y empezar a obtener ventas.
+Al estar enmarcada dentro de las metodologías agile, Scrum se basa en aspectos como:
+•	La flexibilidad en la adopción de cambios y nuevos requisitos durante un proyecto complejo.
+•	El factor humano.
+•	La colaboración e interacción con el cliente.
+•	El desarrollo iterativo como forma de asegurar buenos resultados.
+
+Los pilares o características de la metodología Scrum más importantes son 3
+Transparencia Con el método Scrum todos los implicados tienen conocimiento de qué ocurre en el proyecto y cómo ocurre. Esto hace que haya un entendimiento “común” del proyecto, una visión global.
+Inspección Los miembros del equipo Scrum frecuentemente inspeccionan el progreso para detectar posibles problemas. La inspección no es un examen diario, sino una forma de saber que el trabajo fluye y que el equipo funciona de manera auto-organizada.
+Adaptación Cuando hay algo que cambiar, el equipo se ajusta para conseguir el objetivo del sprint. Esta es la clave para conseguir el éxito en proyectos complejos, donde los requisitos son cambiantes o poco definidos y en donde la adaptación, la innovación, la complejidad y flexibilidad son fundamentales.
+Roles en el equipo Scrum Con la metodología Scrum, el equipo tiene como foco entregar valor y ofrecer resultados de calidad que permitan cumplir los objetivos de negocio del cliente.
+Para ello, los equipos de Scrum son auto-organizados y multifuncionales. Es decir, cada uno es responsable de unas tareas determinadas y de terminarlas en los tiempos acordados. Esto garantiza la entrega de valor del equipo completo, sin necesidad de ayuda o la supervisión minuciosa de otros miembros de la organización.
+En Scrum existen 3 roles muy importantes: Product Owner, Scrum Master y Equipo de desarrollo.
+Product owner: Es el responsable de maximizar el valor del trabajo del equipo de desarrollo. La maximización del valor del trabajo viene de la mano de una buena gestión del Product Backlog, el cual explicaremos más adelante.
+Scrum Master: Es el responsable de que las **técnicas Scrum **sean comprendidas y aplicadas en la organización. Es el manager de Scrum, un líder que se encarga de eliminar impedimentos o inconvenientes que tenga el equipo dentro de un sprint (que ya revisaremos en detalle más adelante), aplicando las mejores técnicas para fortalecer el equipo de marketing digital.
+Equipo de desarrollo: Son los encargados de realizar las tareas priorizadas por el Product Owner. Es un equipo multifuncional y auto-organizado. Son los únicos que estiman las tareas del product backlog, sin dejarse influenciar por nadie.
+
+Sprint: El sprint es el corazón de Scrum, es el contenedor de los demás hitos del proceso. Todo lo que ocurre en una iteración para entregar valor está dentro de un sprint. La duración máxima es de un mes, el tiempo se determina en base al nivel de comunicación que el cliente quiere tener con el equipo. .
+
+Sprint planning: En esta reunión todo el equipo Scrum define qué tareas se van a abordar y cuál será el objetivo del sprint. La primera reunión que se hace en el sprint puede llegar a tener una duración de 8 horas para sprints de un mes. El equipo se hace las siguientes preguntas: ¿Qué se va a hacer en el sprint? En base a ello, se eligen tareas del Product backlog.
+Daily meeting: Es una reunión diaria dentro del sprint que tiene como máximo 15 minutos de duración. En ella debe participar, sí o sí, el equipo de desarrollo y el Scrum Master. El Product Owner no tienen necesidad de estar presente. En esta reunión diaria el equipo de desarrollo hace las siguientes tres preguntas:
+•	¿Qué hice ayer?
+•	¿Qué voy a hacer hoy?
+•	¿Tengo algún impedimento que necesito que me solucionen?
+Esta reunión es la más oportuna para poder inspeccionar el trabajo y poder adaptarse en caso de que haya cambio de tareas dentro de un sprint.
+
+Sprint review: La review del valor que vamos a entregar al cliente se hace en esta reunión, al final de cada sprint. Su duración es de 4 horas para sprints de un mes, y es la única reunión de Scrum a la que puede asistir el cliente. En ella el Product Owner presenta lo desarrollado al cliente y el equipo de desarrollo muestra su funcionamiento. El cliente valida los cambios realizados y además brinda feedback sobre nuevas tareas que el Product Owner tendrá que agregar al Product backlog.
+Sprint retrospective: La retrospectiva es el último evento de Scrum, tiene una duración de 3 horas para Sprints de un mes, y es la reunión del equipo en la que se hace una evaluación de cómo se ha implementado la metodología Scrum en el último sprint.
+
+METODOLOGÍA DE DESARROLLO EJECUCIÓN
+La metodología de desarrollo de ejecución de un proyecto es un documento formal, normalmente breve, que describe tu proyecto en su totalidad, incluidos cuáles son los objetivos, cómo se llevará a cabo y quiénes son las partes interesadas. Es un ingrediente fundamental en la planificación del proyecto porque se usa durante todo el ciclo de vida del proyecto.
+La metodología de desarrollo de ejecución de un proyecto normalmente documenta:
+Motivos para el proyecto
+
+•	Objetivos y limitaciones del proyecto
+•	Quiénes son las principales partes interesadas
+•	Riesgos identificados
+•	Beneficios del proyecto
+•	Descripción general del presupuesto
+
+SPRINT #1 
+En el sprint #1 hemos llevado un control sobre los tiempos de diseño y control de tiempo mediante un scrum.
+Front-End  
+
+# Sprint #1
+En el sprint #1 hemos llevado un control sobre los tiempos de diseño y control de tiempo mediante un scrum. 
+ ## Front-End 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/22.png)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/23.png)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/24.png)
+
+
+En el sprint #1 también contamos con un Scrum de los tiempos de desarrollo de la parte del Back-End, en la cual incluye reuniones que se realiza constantemente con el equipo de desarrollo. 
+## Back-End 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/25.png)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/26.png)
+
+
+Para crear nuestra aplicación vamos a utilizar y crear archivos que nos permitirá navegar entre los archivos y así cargar las rutas que definiremos para cada ventana que deseemos navegar, por lo que utilizaremos un modelo conocido como MVC (MODELO-VISTA-CONTROLADOR.). 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/27.png)
+
+A continuación mostramos la manera en la que se carga un controlador para luego poder visualizar nuestra vista.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/28.png)
+
+En la parte de modelo es donde se ejecutara todo el código QUERY de MYSQL como la carga de datos del formulario en nuestra aplicación y es donde hará el proceso de inserción a la base de datos.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/29.png)
+
+En el modelo de vista cargamos todos los archivos que se cargaran para que pueda ver el usuario cuando navegue en nuestra aplicación.
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/30.png)
+
+
+Por ultimo realizamos prueba de nuestra aplicación que ya está en la web
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/31.png)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/32.png)
+
+El cliente podrá registrarse o crear un nuevo usuario con características de su negocio. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/33.png)
+
+Como podemos al registrar un nuevo usuario al igual que el local podemos ver que nuestro registro se almaceno correctamente a nuestra base de datos que tenemos de manara remota en Amazonaws.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/34.png)
+
+Visualizamos nuestra base de datos y podemos observar que el usuario se almaceno correctamente a nuestra base de datos y con la contraseña encriptada. 
+Como podemos ver al cargar un usuario tenemos acceso a nuestra página principal
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/35.png)
+
+# Sprint #2 
+En nuestro sprint #2 hemos mejorado y trabajado en partes del diseño y la mejora de aplicación tanto en el Front-End y en el Back-End. Es por eso que retomamos el Scrum para medir los tiempos de rediseño y codificación para la aplicación.  
+## Front-End 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/36.png)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/37.png)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/38.png)
+
+
+En el sprint #2 retomamos el Scrum del Back-End para reestructurar el código y mejorar la codificación de nuestra aplicación.  
+## Back-End
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/39.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/40.png)
+
+# Diseño de la aplicación final. 
+Se rediseño la aplicación por lo que nuestra página de inicio estará de la siguiente manera cuando el usuario acceda a nuestro link. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/41.png)
+
+Al login solo le hizo un pequeño ajusto en la parte de redirección al registro. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/42.png)
+
+Por ultimo a la venta de registrar se le modifico ya que solo queremos que el usuario registre un nombre de usuario y contraseña. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/43.png)
+
+La ventana principal después del logeo será la siguiente y como de inicio cargara la vista home o Dashboard. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/44.png)
+
+Contaremos con una sección de Historial donde el usuario podrá ver los productos que registre para su local.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/45.png)
+
+En nuestra siguiente sección será la parte donde el usuario fijara el local y de donde se encuentra el negocio. 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/46.png)
+
+Tendremos un panel para que el usuario pueda poner definir un nombre y una foto de perfil para que sea más amigable su instancia en la aplicación. 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/47.png)
+
+De igual manera tendremos una sección la cual le permitirá al usuario cambiar su contraseña por si no quiere seguir con el que se registró inicialmente. 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/48.png)
+
+# Codificación de Front-End 
+En la parte d front-end codificamos y diseñamos nuestras páginas web como se muestra a continuación.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/49.png)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/50.png)
+
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/51.png)
+
+# Codificación Back-End
+Tenemos todos los componentes para el funcionamiento de SQL asi como las vistas en nuestras páginas web.
+ 
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/52.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/53.png)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/54.png)
+
+En nuestra siguiente imagen es donde se realiza toda la parte de autentificación de los usuarios al momento de logearse con el nombre de usuario y contraseña. 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/55.png)
+
+Contamos con un archivo Js la cual es donde definimos las funciones y operaciones que se realizaran como en nuestro caso al momento que se registre, el usuario no exista etc. Son funciones para ser más intuitivo la aplicación.  
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/56.png)
+
+
+Tenemos un archivo muy importante la cual nos permitió hacer muchas correcciones a nuestra aplicación siendo de mucha ayuda ya que es como hemos encontrado todos los bugs que íbamos generando a través del desarrollo de nuestra aplicación, y cómo podemos observar en la siguiente imagen obtuvimos un total de 32,628 errores. La cual logreamos completar y hacer que la aplicación final no tuviera fallas cuando se le entregue al usuario final.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/Proyecto%20final/57.png)
+
+CONCLUSIÓN
+En el transcurso de la materia Fundamentos de Ingeniera de Software durante este semestre se lograron comprender la importancia de las etapas que requiere un proyecto para llevarlo a cabo. De igual manera se tocaron los puntos necesarios para desarrollar un buen proyecto (Metodologías, calidad de software, valor del producto, propuesta de valor, etc.). Ya que conforme a este podemos entregar un buen producto para satisfacer al cliente.
+
+ANEXOS CIERRE (ACTA DE ACUERDO DE LAS REUNIONES)
+Nombre del proyecto: CB-24H 
+Desarrolladores: Ana Laura Aparicio, Elvis Cruz Bautista, Samuel José Antonio, María Concepción Bautista. 
+Protestan 
+En la Heroica Ciudad de Tlaxiaco Oaxaca, a 16 de diciembre de 2021, comparecen: por una parte, el equipo desarrollador de la aplicación CB-24H integrado por Ana Laura Aparicio, Samuel José Antonio, Elvis Cruz y María Concepción Bautista, y por la otra el C. Alexis Vázquez, dueño y propietario del negocio Oasis Mix, con giro de Bar y Snacks, domiciliado en La Casona, calle Benito Juárez Nº 7, quienes vienen a celebrar un contrato de entrega de software en los términos que a continuación se presentan, exponiendo por primero: 
+I.	Que CB-24H de conformidad con su objeto social, se dedica a la programación e integración de sistemas de software. 
+II.	Que Oasis Mix está interesada en contratar a CB-24H un sistema de software con los requisitos y estipulaciones acordados en este contrato. 
+III.	Que, en base a lo anterior, ambas partes acuerdan la suscripción del presente contrato que se regirá de acuerdo con los siguientes 
+
+Clausulas
+PRIMERA. - DEFINICIONES 
+Por mantenimiento correctivo se entiende en este contrato el definido en el estándar técnico de mantenimiento de software IEEE 1219-1998: “Modificaciones realizadas a un producto de software después de su entrega para corregir fallos descubiertos”. 
+Por mantenimiento adaptativo o perfectivo, en este contrato se entiende el así definido en el mismo estándar técnico de mantenimiento de software IEEE 12191998: “Modificaciones realizadas a un producto de software después de su entrega para adaptar su funcionamiento a nuevas condiciones del entorno de operación, o para ampliar o modificar su funcionamiento”. 
+SEGUNDA. - OBJETO 
+El objeto del presente contrato es el desarrollo del sistema de software del proyecto denominado CB-24H. 
+Este sistema proporcionará al usuario un acceso seguro para realizar la interacción con el mismo. Entre las acciones que este debe realizar son: 
+1.	Registro de usuario. 
+2.	Control y manejo de contraseñas. 
+3.	Crear, modificar datos sobre el establecimiento. 
+4.	Crear y modificar datos sobre productos. 
+5.	Crear y modificar datos del administrador. 
+Características 
+El sistema funcionara con conexión a internet y/o con datos móviles y contara con versiones para Android, Windows, en equipos como computadoras, laptops, tabletas y celulares. 
+TERCERA. - LUGAR DE ENTREGA 
+El sistema con nombre CB-24H, deberá ser entregado e instalado en el lugar denominado La Casona Antigua con domicilio en Calle Benito Juárez #7, en la Heroica Ciudad de Tlaxiaco Oaxaca. 
+CUARTA. - PRECIO, FORMA DE PAGO 
+Oasis Mix pagará a equipo desarrollador la suma total con IVA incluido de $ 15,000.00 MXN por el primer año de uso de este sistema, que es la suma de los valores señalados en las cotizaciones realizadas previamente, lo cual se efectuará en dos cuotas de la siguiente manera: 
+1.	La primera cuota correspondiente al 50%, es decir, $ 7,500.00 MXN. Oasis Mix pagará en el plazo de cinco días hábiles, desde que se encuentre totalmente tramitado el acto administrativo que aprueba el presente contrato, mediante transferencia bancaria a Ana Laura Aparicio integrante del equipo desarrollador. 
+2.	La segunda cuota de $ 7,500.00 MXN se pagará a través de transferencia bancaria a Ana Laura Aparicio, una vez entregado el sistema y se haya aprobado la implementación, correcto funcionamiento y capacitación los funcionarios del equipo desarrollador. 
+En caso de no cumplimiento en el pago de los montos antes mencionados en las fechas convenidas. El equipo desarrollador estará facultada para cobrar una multa, por cada día de atraso equivalente a $100.00 MXN. 
+3.	Una vez entregada y validada cada parte, se iniciará un periodo de garantía del correcto funcionamiento y adecuación a los requisitos de rendimiento y calidad de 3 meses. 
+La garantía cubrirá el servicio de mantenimiento correctivo por parte del equipo desarrollador, con un tiempo de respuesta a las notificaciones de incidencias inferior a las 6 horas laborables desde la notificación, y un tiempo de reparación acorde al esfuerzo técnico necesario para su reparación. 
+La garantía no cubre operaciones de mantenimiento adaptativo o perfectivo. 
+QUINTA. -  TERMINO DEL CONTRATO 
+Ninguna de las partes podrá poner término a este contrato de forma unilateral; sólo se podrá poner fin al mismo por acuerdo de las mismas partes. Sin embargo, el contrato se resolverá por el incumplimiento de alguna de las partes, previo pago de todas las multas contenidas en este mismo contrato. Teniendo en cuenta que la vigencia de este será del día de la firma hasta que transcurran los 365 días contenidos de un año. 
+SEXTA. - GARANTIA Y SERVICIO TECNICO 
+Todos los equipos de software objeto del presente contrato de compraventa, gozan de una garantía de seis meses, a contar de la fecha en que el comprador otorgue el acta de recepción conforme de los equipos y de la capacitación que se señala en la cláusula cuarta letra b) del presente contrato. 
+Por su parte el comprador deberá cumplir con el "Manual de operación de los equipos" que otorgará el vendedor al comprador, al momento de la instalación del sistema. El "Manual de operación de los equipos", se agregará como anexo y forma parte del presente contrato. Por lo que para el evento que el software presente problemas técnicos durante el plazo recién señalado, el equipo desarrollador deberá verificar a través de su personal técnico, que los problemas, no se deben al mal uso de este sistema por partes de los usuarios de Oasis Mix, en cuyo caso se hará efectiva la garantía del fabricante recién señalado. 
+SEPTIMA. - GENERAL 
+Personal: cada parte asume, a título exclusivo el carácter de patrono o empresario de su personal empleado para la ejecución del presente contrato. 
+Interlocutores válidos: para llevar a cabo las comunicaciones necesarias durante la ejecución del contrato se nombran como interlocutores válidos: 
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img195.jpg)
+
+Efecto: El presente contrato surtirá efecto a partir de la fecha de su firma. 
+OCTAVA. - LUGAR DE EJECUCIÓN. 
+Las clausulas establecidas en este contrato son meramente demostrativas, como muestra de satisfacción y conformidad, cada uno de los involucrados en este contrato firman en acuerdo mutuo en La Heroica Ciudad de Tlaxiaco Oaxaca a 17 de diciembre de 2021.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img196.jpg)
