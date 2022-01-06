@@ -1,7 +1,2 @@
 ## INTEGRANTES DEL PROYECTO 
->  **`María Concepción García Castro`**
-
->  **`Elvis Cruz Bautista`**
-
->  **`Samuel José Antonio`**
-
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG1/img1.1.jpg)
