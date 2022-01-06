@@ -1,4 +1,4 @@
-**# DESCRIPCIÓN **
+# DESCRIPCIÓN
 
 Con la creación de CB-24H se pretende facilitar al usuario la selección de café-bar de su preferencia, esto con la intención de brindar mayor información de los establecimientos localizados en la Ciudad de Tlaxiaco, este funcionara con internet en el cual el usuario debe de crearse una cuenta.
 
