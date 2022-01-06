@@ -69,4 +69,15 @@ A lo cual este nos va a desplegar sus propiedades que anteriormente insertamos.
 
 ![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img112.jpg)
 
+En la parte inferior de las propiedades podremos encontrar la pestaña de RESULTADOS & COMENTARIOS con sus respectivos botones.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img113.jpg)
+
+**Resultado **
+
+Como podemos ver, nos marca un 67% de casos aprobados a lo cual se ira mejorando para poder dar un porcentaje más elevado.
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG2/img114.jpg)
+
+
 
