@@ -11,3 +11,5 @@ Se utilizan los diagramas de Gantt con tres fines principales:
 A continuación, se presenta el diagrama de Gantt de nuestro `proyecto CB- 24H
 
 ![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG1/img88.jpg)
+
+![](https://github.com/SistemasTecTlaxiaco/CB-24H/blob/master/IMG1/img89.jpg)
