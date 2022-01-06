@@ -2,7 +2,7 @@ Nombre del proyecto: CB-24H
 
 Desarrolladores: Ana Laura Aparicio, Elvis Cruz Bautista, Samuel José Antonio, María Concepción Bautista. 
 
-                                                                              Protestan 
+                                                                     Protestan 
 
 En la Heroica Ciudad de Tlaxiaco Oaxaca, a 16 de diciembre de 2021, comparecen: por una parte, el equipo desarrollador de la aplicación CB-24H integrado por Ana Laura Aparicio, Samuel José Antonio, Elvis Cruz y María Concepción Bautista, y por la otra el C. Alexis Vázquez, dueño y propietario del negocio Oasis Mix, con giro de Bar y Snacks, domiciliado en La Casona, calle Benito Juárez Nº 7, quienes vienen a celebrar un contrato de lanzamiento de software en los términos que a continuación se presentan, exponiendo por primero: 
 
@@ -12,7 +12,7 @@ II.	Que Oasis Mix está interesada en contratar a CB-24H un sistema de software 
 
 III.	Que, en base a lo anterior, ambas partes acuerdan la suscripción del presente contrato que se regirá de acuerdo con los siguientes 
 
-                                                                            **Clausulas**
+                                                                      **Clausulas**
 
 PRIMERA. - DEFINICIONES 
 
