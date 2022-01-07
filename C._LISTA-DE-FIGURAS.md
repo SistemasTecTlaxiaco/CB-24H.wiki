@@ -1,4 +1,4 @@
-# **TABLA DE ILUSTRACIONES **
+#**TABLA DE ILUSTRACIONES **
  
 Ilustración 1 Objetivo del sistema
 
