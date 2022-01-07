@@ -1,4 +1,4 @@
-# **TABLA DE CONTENIDO **
+# **TABLA DE CONTENIDO**
  
  
 Tabla 1 Integrantes del proyecto 
